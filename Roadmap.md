@@ -141,7 +141,7 @@ We should wait until the executable spec is fully implemented to do a full audit
   - Create live chain validation application
 
 
-### Valid Invalid Generated Chains [3]
+### Validate Invalid Generated Chains [3]
 
 - Audit goblins work to see if we can use it (watch technical meeting presentation and talk to Nick)
 
