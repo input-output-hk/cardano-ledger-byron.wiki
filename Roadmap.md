@@ -2,14 +2,14 @@
 
 ### Finish work on Byron spec [1]
 
+- [Document deviation in delegation validation](https://github.com/input-output-hk/cardano-ledger-specs/issues/244)
+- [Model accounting identity reserves + sum utxo = constant (45b)](https://github.com/input-output-hk/cardano-ledger-specs/issues/299)
 - [~~Federate protocol parameters in the ledger spec~~](https://github.com/input-output-hk/cardano-ledger-specs/issues/344)
 - [~~Split protocol parameters into updatable and non-updateable~~](https://github.com/input-output-hk/cardano-ledger-specs/issues/343)
-- [Model accounting identity reserves + sum utxo = constant (45b)](https://github.com/input-output-hk/cardano-ledger-specs/issues/299)
-- [Specify the abstract size function on the abstract types](https://github.com/input-output-hk/cardano-ledger-specs/issues/298)
+- [~~Specify the abstract size function on the abstract types~~](https://github.com/input-output-hk/cardano-ledger-specs/issues/298) (Moved now from Byron to Shelley)
 - [~~Switch to new notation for assignment/equality~~](https://github.com/input-output-hk/cardano-ledger-specs/issues/296)
 - [~~Define the minimum amount of environment needed for the update interface rules~~](https://github.com/input-output-hk/cardano-ledger-specs/issues/285)
-- [Adapt the formal spec to include metadata in the update](https://github.com/input-output-hk/cardano-ledger-specs/issues/271)
-- [Document deviation in delegation validation](https://github.com/input-output-hk/cardano-ledger-specs/issues/244)
+- [~~Adapt the formal spec to include metadata in the update~~](https://github.com/input-output-hk/cardano-ledger-specs/issues/271)
 
 ### Integrate Concrete Implementation with Consensus [1]
 
