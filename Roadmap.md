@@ -116,6 +116,7 @@ We should wait until the executable spec is fully implemented to do a full audit
 
 ### Address Technical Debt
 
+- [Possible negative multiplication in scaleLovelace function](https://github.com/input-output-hk/cardano-ledger/issues/496)
 - [Give `SlotId` a more specific name, and `FlatSlotId` a better name](https://github.com/input-output-hk/cardano-ledger/issues/170)
 - [~~Investigate epochSlots size~~](https://github.com/input-output-hk/cardano-ledger/issues/209)
 - [Identify for which modules we could add doctests and create tasks for doing this](https://github.com/input-output-hk/cardano-ledger/issues/331)
