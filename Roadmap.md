@@ -80,7 +80,8 @@
 
 ### Finish work on Byron executable specs [2]
 
-- [Implement PBFT rules and any missing dependency STSes in Haskell](https://github.com/input-output-hk/cardano-ledger-specs/issues/364)
+- [Formulate and implement properties for STSes](https://github.com/input-output-hk/cardano-ledger-specs/issues/481)
+- [~~Implement PBFT rules and any missing dependency STSes in Haskell~~](https://github.com/input-output-hk/cardano-ledger-specs/issues/364)
 - [~~Replace Map with Bimap in the delegation state (PR #400)~~](https://github.com/input-output-hk/cardano-ledger-specs/issues/326)
 - [Add coverage information in the delegation spec tests](https://github.com/input-output-hk/cardano-ledger-specs/issues/297)
 - [Check property: every valid protocol update allows to produce new blocks](https://github.com/input-output-hk/cardano-ledger-specs/issues/287)
