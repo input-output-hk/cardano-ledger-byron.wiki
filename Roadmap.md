@@ -1,4 +1,4 @@
-## In Progress
+## Milestones
 
 :hammer: [Consensus/Ledger Integration Finished](https://github.com/input-output-hk/cardano-ledger/milestone/12)
 
@@ -52,7 +52,7 @@
 - [Add property tests for UTxO: no double spending and utxo is inputs minus outputs](https://github.com/input-output-hk/cardano-ledger-specs/issues/263)
 - [~~Define a semigroup instance for `PairSet` (PR #412)~~](https://github.com/input-output-hk/cardano-ledger-specs/issues/262)
 
-### Audit Executable Spec against Formal Spec [3]
+### Audit Executable Spec against Formal Spec
 
 We should wait until the executable spec is fully implemented to do a full audit
 
