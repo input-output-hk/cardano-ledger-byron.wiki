@@ -15,7 +15,7 @@
 ### Validate Valid Generated Chains against Full Spec
 
 - Generator for (valid) full chain
-  - Implement generator for blocks with all stuff
+  - Implement generator for complete blocks 
 
 - Elaboration of full abstract chain
 
