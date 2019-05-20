@@ -1,6 +1,16 @@
-## Byron-Shelley Bridge
+## In Progress
 
-### Finish work on Byron spec [1]
+:hammer: [Consensus/Ledger Integration Finished](https://github.com/input-output-hk/cardano-ledger/milestone/12)
+
+:hammer: [Valid Chain Generation with UTxO and Delgation](https://github.com/input-output-hk/cardano-ledger/milestone/10)
+
+:hammer: [Invalid Chain Generation Clearly Planned](https://github.com/input-output-hk/cardano-ledger/milestone/9)
+
+:hammer: [Technical Debt 20/05/19](https://github.com/input-output-hk/cardano-ledger/milestone/11)
+
+## Byron-Shelley Bridge High-Level Backlog
+
+### Finish work on Byron spec
 
 - [Document deviation in delegation validation](https://github.com/input-output-hk/cardano-ledger-specs/issues/244)
 - [Model accounting identity reserves + sum utxo = constant (45b)](https://github.com/input-output-hk/cardano-ledger-specs/issues/299)
@@ -11,74 +21,23 @@
 - [~~Define the minimum amount of environment needed for the update interface rules~~](https://github.com/input-output-hk/cardano-ledger-specs/issues/285)
 - [~~Adapt the formal spec to include metadata in the update~~](https://github.com/input-output-hk/cardano-ledger-specs/issues/271)
 
-### Integrate Concrete Implementation with Consensus [1]
+### Validate Valid Generated Chains against Full Spec
 
-- ~~Change `updateChain` to reflect only the non-protocol parts~~
-  - CLOSED: [2019-03-12 Tue 12:48]
-- ~~Hook `updateChain` in to `applyLedgerState`~~
-  - CLOSED: [2019-03-25 Mon 15:24]
-  - Need to work out what to do with the genesis config
-  - Convert from `MonadError` to `Except`.
-- ~~Add `LedgerEnv` data family to `UpdateLedger`~~
-  - CLOSED: [2019-03-25 Mon 15:23]
-  - This will be used to deal with genesis config.
-- ~~Add additional header processing method to `UpdateLedger`~~
-  - CLOSED: [2019-03-25 Mon 15:24]
-- Split between header and ledger state
-  - At the moment, these are treated as a single state type continuously updated.
-    Aim is to be able to compute header state for slots in a window around the
-    current slot.
 
-    Also want to be able to step the header state as we go forward.
-
-    Window denotes the period in which we can step forward. When we decide on an
-    actual fork, we run forward and re-incorporate the changes (e.g. we don't try
-    to re-fold in the header state).
-
-    Bracket the header and chain updates in the `applyLedgerStateExt`.
-
-    `step :: LedgerState -> Header -> HeaderState -> Either Error HeaderState`
-
-    Note that this depends on the header/body split being introduced - Thomas
-    Winant is working on this.
-- ~~Implement PBFT protocol~~
-  - CLOSED: [2019-03-29 Fri 14:17]
-- ~~Test PBFT against mock ledger~~
-- Test PBFT against real (Byron) ledger
-
-### Validate Valid Generated Chains against Full Spec [2]
-
-- Byron ledger rules fully implemented in executable spec - Nick/Luke
-  - ~~Delegation rules~~
-  - UTXO rules
-    - Incorporate update rules
-  - ~~Update rules~~
-  - ~~Update interface rules~~
-  - Chain rule tying everything together
-- ~~Byron ledger rules fully implemented in implementation [Milestone?]~~
-  - ~~Delegation rules~~
-  - ~~UTXO rules~~
-    - ~~Incorporate update rules~~
-  - ~~Update rules~~
-  - ~~Update interface rules~~
-  - ~~Chain rule tying everything together~~
-- ~~Test validation rules against mainnet~~
-  - ~~Add update mechanism into mainnet chain tests~~
 - Generator for (valid) full chain
-  - ~~Merge Ru’s PR with hedgehog stuff~~
   - Implement generator for blocks with all stuff
-  - ~~Scaffolding to embed CHAIN inside h-s-m~~
-  - ~~Scaffolding for other systems inside h-s-m~~
+
 - Elaboration of full abstract chain
+
 - Remove ‘HasTrace’
   - Change existing properties to use hedgehog state machine approach
-- ~~Test harness to generate chains, elaborate, and validate them~~
+
 - Account principle (nice-to-have)
   - Design in LaTeX spec
   - Implement in executable spec
   - Implement in concrete rules
 
-### Finish work on Byron executable specs [2]
+### Finish work on Byron executable specs
 
 - [Formulate and implement properties for STSes](https://github.com/input-output-hk/cardano-ledger-specs/issues/481)
 - [~~Implement PBFT rules and any missing dependency STSes in Haskell~~](https://github.com/input-output-hk/cardano-ledger-specs/issues/364)
@@ -97,29 +56,8 @@
 
 We should wait until the executable spec is fully implemented to do a full audit
 
-### Live Chain Validation in `cardano-shell` [3]
-
-- Live validation [Break down?]
-  - Byron-proxy, responsible for downloading blocks (Alexander Vieth needs to complete this) - https://github.com/input-output-hk/ouroboros-network/pull/410
-  - Familiarize with the proxy API
-  - Create live chain validation application
-
-### Validate Invalid Generated Chains [3]
-
-- Audit goblins work to see if we can use it (watch technical meeting presentation and talk to Nick)
-- Create a plan for working on this and including it in the tests
-
 ### Performance Optimisation
 
 - Profile chain validation and identify performance hot-spots
   - Audit memory-use during a bulk validation (ensure there aren’t any leaks)
   - Ensure that the ledger state does not contain any thunks at each step after applying state update rules
-
-### Address Technical Debt
-
-- [Possible negative multiplication in scaleLovelace function](https://github.com/input-output-hk/cardano-ledger/issues/496)
-- [Give `SlotId` a more specific name, and `FlatSlotId` a better name](https://github.com/input-output-hk/cardano-ledger/issues/170)
-- [~~Investigate epochSlots size~~](https://github.com/input-output-hk/cardano-ledger/issues/209)
-- [Identify for which modules we could add doctests and create tasks for doing this](https://github.com/input-output-hk/cardano-ledger/issues/331)
-- [The types in kEpochSlots are misleading](https://github.com/input-output-hk/cardano-ledger/issues/333)
-- [~~Propagate Bi to From/ToCBOR Change~~](https://github.com/input-output-hk/cardano-ledger/issues/145)
