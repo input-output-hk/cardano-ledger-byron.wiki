@@ -19,10 +19,6 @@
 
 - Elaboration of full abstract chain
 
-- Remove ‘HasTrace’
-  - Change existing properties to use hedgehog state machine approach
-
-
 ### Finish work on Byron executable specs
 
 - [Formulate and implement properties for STSes](https://github.com/input-output-hk/cardano-ledger-specs/issues/481)
