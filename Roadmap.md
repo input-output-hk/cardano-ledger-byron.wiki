@@ -22,10 +22,6 @@
 - Remove ‘HasTrace’
   - Change existing properties to use hedgehog state machine approach
 
-- Account principle (nice-to-have)
-  - Design in LaTeX spec
-  - Implement in executable spec
-  - Implement in concrete rules
 
 ### Finish work on Byron executable specs
 
