@@ -23,6 +23,7 @@
 
 - Sync the formal and executable specs
 - Revisit how to specify initial rules, and how to encode them in our executable specs
+- Think how to specify global constants in the STS formalism, so that we can test with different values (e.g. test with different values of `k`).
 - [Formulate and implement properties for STSes](https://github.com/input-output-hk/cardano-ledger-specs/issues/481)
 - [Add coverage information in the delegation spec tests](https://github.com/input-output-hk/cardano-ledger-specs/issues/297)
 - [Check property: every valid protocol update allows to produce new blocks](https://github.com/input-output-hk/cardano-ledger-specs/issues/287)
