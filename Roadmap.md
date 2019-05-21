@@ -21,6 +21,8 @@
 
 ### Finish work on Byron executable specs
 
+- Sync the formal and executable specs
+- Revisit how to specify initial rules, and how to encode them in our executable specs
 - [Formulate and implement properties for STSes](https://github.com/input-output-hk/cardano-ledger-specs/issues/481)
 - [Add coverage information in the delegation spec tests](https://github.com/input-output-hk/cardano-ledger-specs/issues/297)
 - [Check property: every valid protocol update allows to produce new blocks](https://github.com/input-output-hk/cardano-ledger-specs/issues/287)
