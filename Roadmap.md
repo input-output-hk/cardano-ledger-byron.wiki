@@ -52,3 +52,10 @@ This section contains proposals for future work in cardano ledger, which arise w
 
 The proposals described in this section need to be analyzed and prioritized (triaged), so that they can be placed in our high level backlog. Once in this backlog, a proposal can be made part of our milestones.
 
+### Reorganize the Byron ledger rules
+
+Each of the chain ledger rules are separated in modules, this allow us to get a nice dependency graph of the rules using `graphmod`:
+
+<img src=https://i.imgur.com/PZpuDGY.png width=400/>
+
+By having such a dependency graph we can quickly visualize the dependency among the rules, which helps breaking down work that affects a large portion of the rules, for instance writing properties for them, or syncing formal and executable specs.
