@@ -12,6 +12,8 @@
 
 ## Byron-Shelley Bridge High-Level Backlog
 
+The tasks detailed in the following sections are broadly prioritized.
+
 ### Validate Valid Generated Chains against Full Spec
 
 - Generator for (valid) full chain
@@ -40,3 +42,13 @@ We should wait until the executable spec is fully implemented to do a full audit
 - Profile chain validation and identify performance hot-spots
   - Audit memory-use during a bulk validation (ensure there aren’t any leaks)
   - Ensure that the ledger state does not contain any thunks at each step after applying state update rules
+
+## Work proposals
+
+This section contains proposals for future work in cardano ledger, which arise while working on our biweekly springs and can refer to:
+
+- improvements (e.g. re-design or refactoring)
+- new features
+
+The proposals described in this section need to be analyzed and prioritized (triaged), so that they can be placed in our high level backlog. Once in this backlog, a proposal can be made part of our milestones.
+
