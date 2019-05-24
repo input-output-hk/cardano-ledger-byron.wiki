@@ -21,6 +21,12 @@ The tasks detailed in the following sections are broadly prioritized.
 
 - Elaboration of full abstract chain
 
+### Multiple Validation Modes (related to input-output-hk/ouroboros-network#440)
+
+- We need to be able to run validation with a signal that may have been previously applied
+- There should be three scenarios: NewSignal/NewState, OldSignal/NewState, OldSignal/OldState
+- We should customise which predicates should be run depending on the situation
+
 ### Finish work on Byron executable specs
 
 - Sync the formal and executable specs
