@@ -68,3 +68,7 @@ Each of the chain ledger rules are separated in modules, this allow us to get a 
 By having such a dependency graph we can quickly visualize the dependency among the rules, which helps breaking down work that affects a large portion of the rules, for instance writing properties for them, or syncing formal and executable specs.
 
 This task involves reorganizing the ledger rules so that each rule is in its own module, like they are in the chain executable spec.
+
+### Classify the chain and delegation traces
+
+The Byron executable specs do not check the kind of traces that are generated when testing the `CHAIN` and `DELEG` STS's. We should add classification and inspect that we cover the interesting cases.
