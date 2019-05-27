@@ -34,11 +34,11 @@ _Related to [input-output-hk/ouroboros-network#440](https://github.com/input-out
 - Revisit how to specify initial rules, and how to encode them in our executable specs
 - Think how to specify global constants in the STS formalism, so that we can test with different values (e.g. test with different values of `k`).
 - [Formulate and implement properties for STSes](https://github.com/input-output-hk/cardano-ledger-specs/issues/481)
+  - Specify and test property: [delegation certificates cannot be replayed](https://github.com/input-output-hk/cardano-ledger-specs/issues/511)
+  - [Check property: every valid protocol update allows to produce new blocks](https://github.com/input-output-hk/cardano-ledger-specs/issues/287)
+  - [Add property test: utxo and transaction outputs must be disjoint](https://github.com/input-output-hk/cardano-ledger-specs/issues/284)
+  - [Add property tests for UTxO: no double spending and utxo is inputs minus outputs](https://github.com/input-output-hk/cardano-ledger-specs/issues/263)
 - [Add coverage information in the delegation spec tests](https://github.com/input-output-hk/cardano-ledger-specs/issues/297)
-- [Check property: every valid protocol update allows to produce new blocks](https://github.com/input-output-hk/cardano-ledger-specs/issues/287)
-- [Add property test: utxo and transaction outputs must be disjoint](https://github.com/input-output-hk/cardano-ledger-specs/issues/284)
-- [Identify the transition systems that need properties and write issues for it](https://github.com/input-output-hk/cardano-ledger-specs/issues/268)
-- [Add property tests for UTxO: no double spending and utxo is inputs minus outputs](https://github.com/input-output-hk/cardano-ledger-specs/issues/263)
 
 ### Audit Executable Spec against Formal Spec
 
