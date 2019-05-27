@@ -80,3 +80,12 @@ We need to take fees into account in the generators. This means that the generat
 ### Select which tests to run
 
 As our tests grow larger, while developing we do not want to run all the tests in a test suite. Use the functionality provided by `tasty` to select which tests to run via command line arguments. See [this PR](https://github.com/input-output-hk/cardano-ledger/pull/518) for inspiration :smiling_imp: 
+
+### Allow an additional state in the trace generator
+
+In the UTXOW trace generator we need a set of addresses to generate:
+
+- an initial UTxO
+- transactions
+
+At the moment this set of addresses is hardcoded. However it'd be sensible to allow the `initEnvGen` and `sigGen` to take an additional state that allows to pass information that is related to the trace generation algorithm but unrelated to the STS (such as the set of addresses above).
