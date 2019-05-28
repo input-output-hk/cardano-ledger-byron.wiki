@@ -92,4 +92,9 @@ At the moment this set of addresses is hardcoded. However it'd be sensible to al
 
 ### Investigate how we can specify initial states outside our operational rules
 
+This requires:
+
+- coming up with notation for specifying the initial states of the system
+- adapt the STS framework accordingly
+
 For background see [this thread](https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558346452097200) and [this thread](https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558431425131800).
