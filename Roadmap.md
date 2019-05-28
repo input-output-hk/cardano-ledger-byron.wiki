@@ -98,3 +98,7 @@ This requires:
 - adapt the STS framework accordingly
 
 For background see [this thread](https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558346452097200) and [this thread](https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558431425131800).
+
+### Create a stylish Haskell configuration and instructions on how to use it
+
+In order to have consistent formatting of language extensions declarations and module imports we should use stylish Haskell. We can use as inspiration the [configuration used in `cardano-sl`](https://github.com/input-output-hk/cardano-sl/blob/develop/.stylish-haskell.yaml).
