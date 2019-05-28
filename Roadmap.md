@@ -89,3 +89,7 @@ In the UTXOW trace generator we need a set of addresses to generate:
 - transactions
 
 At the moment this set of addresses is hardcoded. However it'd be sensible to allow the `initEnvGen` and `sigGen` to take an additional state that allows to pass information that is related to the trace generation algorithm but unrelated to the STS (such as the set of addresses above).
+
+### Investigate how we can specify initial states outside our operational rules
+
+For background see [this thread](https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558346452097200) and [this thread](https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558431425131800).
