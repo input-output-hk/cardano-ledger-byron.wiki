@@ -106,3 +106,7 @@ In order to have consistent formatting of language extensions declarations and m
 ### Add tests to the Relation instances
 
 In the STS rules we rely heavily on the `Relation` instances in `byron/ledger/executable-spec/src/Ledger/Core.hs`. These should be tested so that we can detect potential errors as soon as possible.
+
+### Classify the generators in the Byron executable specs
+
+We have a lot of generators now for environment, states, and signals. We should classify them to make sure we're covering all the interesting cases. We should add tests that use [`cover`](http://hackage.haskell.org/package/hedgehog-1.0/docs/Hedgehog.html#v:cover) to make sure we get the desired coverage for our generated data. This desired coverage depends on the use case of course.
