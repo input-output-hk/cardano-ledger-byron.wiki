@@ -102,3 +102,7 @@ For background see [this thread](https://input-output-rnd.slack.com/archives/CCR
 ### Create a stylish Haskell configuration and instructions on how to use it
 
 In order to have consistent formatting of language extensions declarations and module imports we should use stylish Haskell. We can use as inspiration the [configuration used in `cardano-sl`](https://github.com/input-output-hk/cardano-sl/blob/develop/.stylish-haskell.yaml).
+
+### Add tests to the Relation instances
+
+In the STS rules we rely heavily on the `Relation` instances in `byron/ledger/executable-spec/src/Ledger/Core.hs`. These should be tested so that we can detect potential errors as soon as possible.
