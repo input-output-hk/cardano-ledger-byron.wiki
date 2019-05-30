@@ -110,3 +110,7 @@ In the STS rules we rely heavily on the `Relation` instances in `byron/ledger/ex
 ### Classify the generators in the Byron executable specs
 
 We have a lot of generators now for environment, states, and signals. We should classify them to make sure we're covering all the interesting cases. We should add tests that use [`cover`](http://hackage.haskell.org/package/hedgehog-1.0/docs/Hedgehog.html#v:cover) to make sure we get the desired coverage for our generated data. This desired coverage depends on the use case of course.
+
+### Add more tests for the `typeReps` and `abstracSize` functions
+
+We currently don't check that these functions are correctly defined for the types defined in the executable specs. We should add them.
