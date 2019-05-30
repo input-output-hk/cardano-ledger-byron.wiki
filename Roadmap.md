@@ -17,7 +17,7 @@ The tasks detailed in the following sections are broadly prioritized.
 ### Validate Valid Generated Chains against Full Spec
 
 - Generator for (valid) full chain
-  - Implement generator for complete blocks 
+  - Implement generator for complete blocks
 
 - Elaboration of full abstract chain
 
@@ -80,7 +80,7 @@ We need to take fees into account in the generators. This means that the generat
 
 ### Select which tests to run
 
-As our tests grow larger, while developing we do not want to run all the tests in a test suite. Use the functionality provided by `tasty` to select which tests to run via command line arguments. See [this PR](https://github.com/input-output-hk/cardano-ledger/pull/518) for inspiration :smiling_imp: 
+As our tests grow larger, while developing we do not want to run all the tests in a test suite. Use the functionality provided by `tasty` to select which tests to run via command line arguments. See [this PR](https://github.com/input-output-hk/cardano-ledger/pull/518) for inspiration :smiling_imp:
 
 ### Allow an additional state in the trace generator
 
@@ -104,14 +104,16 @@ For background see [this thread](https://input-output-rnd.slack.com/archives/CCR
 
 In order to have consistent formatting of language extensions declarations and module imports we should use stylish Haskell. We can use as inspiration the [configuration used in `cardano-sl`](https://github.com/input-output-hk/cardano-sl/blob/develop/.stylish-haskell.yaml).
 
-### Add tests to the Relation instances
-
-In the STS rules we rely heavily on the `Relation` instances in `byron/ledger/executable-spec/src/Ledger/Core.hs`. These should be tested so that we can detect potential errors as soon as possible.
-
 ### Classify the generators in the Byron executable specs
 
 We have a lot of generators now for environment, states, and signals. We should classify them to make sure we're covering all the interesting cases. We should add tests that use [`cover`](http://hackage.haskell.org/package/hedgehog-1.0/docs/Hedgehog.html#v:cover) to make sure we get the desired coverage for our generated data. This desired coverage depends on the use case of course.
 
-### Add more tests for the `typeReps` and `abstracSize` functions
+### Make executable specs more robust
+
+#### Add tests to the Relation instances
+
+In the STS rules we rely heavily on the `Relation` instances in `byron/ledger/executable-spec/src/Ledger/Core.hs`. These should be tested so that we can detect potential errors as soon as possible.
+
+#### Add more tests for the `typeReps` and `abstracSize` functions
 
 We currently don't check that these functions are correctly defined for the types defined in the executable specs. We should add them.
