@@ -30,6 +30,7 @@ _Related to [input-output-hk/ouroboros-network#440](https://github.com/input-out
 
 ### Finish work on Byron executable specs
 
+- [Fix HasTypeReps instances for `Tx` and `TxWits`](https://github.com/input-output-hk/cardano-ledger-specs/issues/523)
 - Sync the formal and executable specs
 - Revisit how to specify initial rules, and how to encode them in our executable specs
 - Think how to specify global constants in the STS formalism, so that we can test with different values (e.g. test with different values of `k`).
