@@ -16,7 +16,7 @@ implementation actually conforms to the
 [specifications](https://github.com/input-output-hk/cardano-ledger-specs/tree/master/byron).
 
 For carrying out this validation, the idea is to generate random chains of
-blocks according our [formal
+blocks according to our [formal
 specification](https://hydra.iohk.io/job/Cardano/cardano-ledger-specs/byronChainSpec/latest/download-by-type/doc-pdf/blockchain-spec).
 These blocks are then elaborated into concrete blocks, and the *actual* ledger
 validation is run on those blocks to check that the generated valid blocks are
