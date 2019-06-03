@@ -79,6 +79,11 @@ properties.
 We should check that the executable specification matches its formal
 counterpart.
 
+- Audit Delegation rules
+- Audit Update rules
+- Audit UTXO rules
+
+
 ## Performance Optimisation
 
 - Profile chain validation and identify performance hot-spots
