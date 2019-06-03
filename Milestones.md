@@ -2,6 +2,12 @@
 
 ## Weeks 23-24 2019:
 
+- [Conformance Tests with Full Ledger](https://github.com/input-output-hk/cardano-ledger/milestone/15)
+
+- [Invalid Chain Generation Weeks 23-24](https://github.com/input-output-hk/cardano-ledger/milestone/14)
+
+- [Technical Debt Weeks 23-24](https://github.com/input-output-hk/cardano-ledger/milestone/13)
+
 - [Operational Rules Properties]()
 
 - [Formal specs improvements]()
