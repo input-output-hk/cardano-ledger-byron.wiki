@@ -2,7 +2,13 @@
 
 ## Weeks 23-24 2019:
 
--  [TBD]()
+- [Operational Rules Properties]()
+
+- [Formal specs improvements]()
+
+- [Executable specs improvements]()
+
+- [Development workflow improvements]()
 
 ## Weeks 21-22 2019:
 
