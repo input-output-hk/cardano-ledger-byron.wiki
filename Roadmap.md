@@ -3,6 +3,7 @@
 The tasks detailed in the following sections are broadly prioritized.
 
 - :hammer: [Validate Valid Generated Chains against Full Specification](#validate-valid-generated-chains-against-full-specification)
+- :hammer: [Validate Invalid Generated Chains against Full Specification](#validate-valid-generated-chains-against-full-specification)
 - :hammer: [Multiple Validation Modes](#multiple-validation-modes)
 - :hammer: [Finish work on Byron executable specs](#finish-work-on-byron-executable-specs)
 - :construction: [Audit Executable Spec against Formal Spec](#audit-executable-spec-against-formal-spec)
@@ -47,6 +48,10 @@ symbols have the following meaning:
 These issues belong to this task:
 
 - [Add coverage information in the delegation spec tests](https://github.com/input-output-hk/cardano-ledger-specs/issues/297)
+
+## Validate Invalid Generated Chains against Full Specification
+
+This task extends our conformance tests to cover the case of invalid chains. Here we want to check that the executable specification and concrete implementation agree on when the validation should fail.
 
 ## Multiple Validation Modes
 _Related to [input-output-hk/ouroboros-network#440](https://github.com/input-output-hk/ouroboros-network/issues/440)_
