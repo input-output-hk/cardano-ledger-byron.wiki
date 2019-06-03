@@ -8,13 +8,13 @@
 
 - [Technical Debt Weeks 23-24](https://github.com/input-output-hk/cardano-ledger/milestone/13)
 
-- [Operational Rules Properties]()
+- [Operational Rules Properties](https://github.com/input-output-hk/cardano-ledger-specs/milestone/12)
 
-- [Formal specs improvements]()
+- [Formal Specs Improvements](https://github.com/input-output-hk/cardano-ledger-specs/milestone/13)
 
-- [Executable specs improvements]()
+- [Executable Specs Improvements](https://github.com/input-output-hk/cardano-ledger-specs/milestone/14)
 
-- [Development workflow improvements]()
+- [Development workflow improvements](https://github.com/input-output-hk/cardano-ledger-specs/milestone/15)
 
 ## Weeks 21-22 2019:
 
