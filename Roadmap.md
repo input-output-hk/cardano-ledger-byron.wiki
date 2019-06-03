@@ -2,6 +2,12 @@
 
 The tasks detailed in the following sections are broadly prioritized.
 
+- :hammer: [Validate Valid Generated Chains against Full Specification](#validate-valid-generated-chains-against-full-specification)
+- :hammer: [Multiple Validation Modes](#multiple-validation-modes)
+- :hammer: [Finish work on Byron executable specs](#finish-work-on-byron-executable-specs)
+- :construction: [Audit Executable Spec against Formal Spec](#audit-executable-spec-against-formal-spec)
+- :construction: [Performance Optimisation](#performance-optimisation)
+
 ## Validate Valid Generated Chains against Full Specification
 
 This task is about testing that the
@@ -35,7 +41,7 @@ symbols have the following meaning:
 |------------|--------------------|--------------------|--------------------|----------------|
 | Delegation | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :construction: |
 | Update     | :construction:     | :construction:     | :construction:     | :construction: |
-| UTxO       | :hammer:           | :hammer:           | :hammer:           | :construction:               |
+| UTxO       | :hammer:           | :heavy_check_mark: | :hammer:           | :construction: |
 
 
 ## Multiple Validation Modes
