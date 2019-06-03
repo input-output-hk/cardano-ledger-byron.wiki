@@ -3,7 +3,7 @@
 The tasks detailed in the following sections are broadly prioritized.
 
 - :hammer: [Validate Valid Generated Chains against Full Specification](#validate-valid-generated-chains-against-full-specification)
-- :hammer: [Validate Invalid Generated Chains against Full Specification](#validate-valid-generated-chains-against-full-specification)
+- :hammer: [Validate Invalid Generated Chains against Full Specification](#validate-invalid-generated-chains-against-full-specification)
 - :hammer: [Multiple Validation Modes](#multiple-validation-modes)
 - :hammer: [Finish work on Byron executable specs](#finish-work-on-byron-executable-specs)
 - :construction: [Audit Executable Spec against Formal Spec](#audit-executable-spec-against-formal-spec)
