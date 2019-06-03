@@ -16,7 +16,7 @@
 
 - [Executable Specs Improvements](https://github.com/input-output-hk/cardano-ledger-specs/milestone/14)
 
-- [Development workflow improvements](https://github.com/input-output-hk/cardano-ledger-specs/milestone/15)
+- [Development Workflow Improvements](https://github.com/input-output-hk/cardano-ledger-specs/milestone/15)
 
 ## Weeks 21-22 2019:
 
