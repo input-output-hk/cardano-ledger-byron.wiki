@@ -1,11 +1,17 @@
 # Milestones
 
-:hammer: [Consensus/Ledger Integration Finished](https://github.com/input-output-hk/cardano-ledger/milestone/12)
+## Weeks 23-24 2019:
 
-:hammer: [Valid Chain Generation with UTxO and Delgation](https://github.com/input-output-hk/cardano-ledger/milestone/10)
+-  [TBD]()
 
-:hammer: [Invalid Chain Generation Clearly Planned](https://github.com/input-output-hk/cardano-ledger/milestone/9)
+## Weeks 21-22 2019:
 
-:hammer: [Technical Debt 20/05/19](https://github.com/input-output-hk/cardano-ledger/milestone/11)
+- [Consensus/Ledger Integration Finished](https://github.com/input-output-hk/cardano-ledger/milestone/12)
 
-:hammer: [Byron 31/05/19](https://github.com/input-output-hk/cardano-ledger-specs/milestone/9)
+- [Valid Chain Generation with UTxO and Delgation](https://github.com/input-output-hk/cardano-ledger/milestone/10)
+
+- [Invalid Chain Generation Clearly Planned](https://github.com/input-output-hk/cardano-ledger/milestone/9)
+
+- [Technical Debt 20/05/19](https://github.com/input-output-hk/cardano-ledger/milestone/11)
+
+- [Byron 31/05/19](https://github.com/input-output-hk/cardano-ledger-specs/milestone/9)
