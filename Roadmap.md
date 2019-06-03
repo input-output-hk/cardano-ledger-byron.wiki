@@ -128,10 +128,6 @@ The Byron executable specs do not check the kind of traces that are generated wh
 
 We need to take fees into account in the generators. This means that the generators should take into account the minimum fee, determined via the protocol parameters `a` and `b`. The transaction generators must produce transactions that can cover the minimum fee. This in turn requires that the UTxO has a balance high enough to allow the production of transactions that can cover the minimum fee.
 
-## Select which tests to run
-
-As our tests grow larger, while developing we do not want to run all the tests in a test suite. Use the functionality provided by `tasty` to select which tests to run via command line arguments. See [this PR](https://github.com/input-output-hk/cardano-ledger/pull/518) for inspiration :smiling_imp:
-
 ## Allow an additional state in the trace generator
 
 In the UTXOW trace generator we need a set of addresses to generate:
