@@ -2,6 +2,8 @@
 
 ## Weeks 23-24 2019:
 
+- [Consensus/Ledger Interface Additions](https://github.com/input-output-hk/cardano-ledger/milestone/16)
+
 - [Conformance Tests with Full Ledger](https://github.com/input-output-hk/cardano-ledger/milestone/15)
 
 - [Invalid Chain Generation Weeks 23-24](https://github.com/input-output-hk/cardano-ledger/milestone/14)
