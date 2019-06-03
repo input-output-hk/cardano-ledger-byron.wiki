@@ -44,6 +44,10 @@ symbols have the following meaning:
 | UTxO       | :hammer:           | :heavy_check_mark: | :hammer:           | :construction: |
 
 
+These issues belong to this task:
+
+- [Add coverage information in the delegation spec tests](https://github.com/input-output-hk/cardano-ledger-specs/issues/297)
+
 ## Multiple Validation Modes
 _Related to [input-output-hk/ouroboros-network#440](https://github.com/input-output-hk/ouroboros-network/issues/440)_
 
@@ -57,16 +61,23 @@ _Related to [input-output-hk/ouroboros-network#440](https://github.com/input-out
 - Sync the formal and executable specs
 - Revisit how to specify initial rules, and how to encode them in our executable specs
 - Think how to specify global constants in the STS formalism, so that we can test with different values (e.g. test with different values of `k`).
-- [Formulate and implement properties for STSes](https://github.com/input-output-hk/cardano-ledger-specs/issues/481)
-  - Specify and test property: [delegation certificates cannot be replayed](https://github.com/input-output-hk/cardano-ledger-specs/issues/511)
-  - [Check property: every valid protocol update allows to produce new blocks](https://github.com/input-output-hk/cardano-ledger-specs/issues/287)
-  - [Add property test: utxo and transaction outputs must be disjoint](https://github.com/input-output-hk/cardano-ledger-specs/issues/284)
-  - [Add property tests for UTxO: no double spending and utxo is inputs minus outputs](https://github.com/input-output-hk/cardano-ledger-specs/issues/263)
-- [Add coverage information in the delegation spec tests](https://github.com/input-output-hk/cardano-ledger-specs/issues/297)
 
-## Audit Executable Spec against Formal Spec
+## Formulate and Implement Properties for our Operational Rules
 
-We should wait until the executable spec is fully implemented to do a full audit
+To make sure our rules are sound we should test them against some desirable
+properties.
+
+- [formulate properties for the different transition systems](https://github.com/input-output-hk/cardano-ledger-specs/issues/481)
+- [delegation certificates cannot be replayed](https://github.com/input-output-hk/cardano-ledger-specs/issues/511)
+- [every valid protocol update allows to produce new blocks](https://github.com/input-output-hk/cardano-ledger-specs/issues/287)
+- [utxo and transaction outputs must be disjoint](https://github.com/input-output-hk/cardano-ledger-specs/issues/284)
+- [no double spending and utxo is inputs minus outputs](https://github.com/input-output-hk/cardano-ledger-specs/issues/263)
+
+
+## Audit Executable Specification against Formal Specification
+
+We should check that the executable specification matches its formal
+counterpart.
 
 ## Performance Optimisation
 
