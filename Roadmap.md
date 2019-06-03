@@ -1,34 +1,51 @@
-## Milestones
-
-:hammer: [Consensus/Ledger Integration Finished](https://github.com/input-output-hk/cardano-ledger/milestone/12)
-
-:hammer: [Valid Chain Generation with UTxO and Delgation](https://github.com/input-output-hk/cardano-ledger/milestone/10)
-
-:hammer: [Invalid Chain Generation Clearly Planned](https://github.com/input-output-hk/cardano-ledger/milestone/9)
-
-:hammer: [Technical Debt 20/05/19](https://github.com/input-output-hk/cardano-ledger/milestone/11)
-
-:hammer: [Byron 31/05/19](https://github.com/input-output-hk/cardano-ledger-specs/milestone/9)
-
-## Byron-Shelley Bridge High-Level Backlog
+# Byron-Shelley Bridge High-Level Roadmap
 
 The tasks detailed in the following sections are broadly prioritized.
 
-### Validate Valid Generated Chains against Full Spec
+## Validate Valid Generated Chains against Full Specification
 
-- Generator for (valid) full chain
-  - Implement generator for complete blocks
+This task is about testing that the
+[`cardano-ledger`](https://github.com/input-output-hk/cardano-ledger)
+implementation actually conforms to the
+[specifications](https://github.com/input-output-hk/cardano-ledger-specs/tree/master/byron).
 
-- Elaboration of full abstract chain
+For carrying out this validation, the idea is to generate random chains of
+blocks according our [formal
+specification](https://hydra.iohk.io/job/Cardano/cardano-ledger-specs/byronChainSpec/latest/download-by-type/doc-pdf/blockchain-spec).
+These blocks are then elaborated into concrete blocks, and the *actual* ledger
+validation is run on those blocks to check that the generated valid blocks are
+also valid according to the concrete implementation.
 
-### Multiple Validation Modes
+
+This task can be broken down into the following sub-tasks:
+
+- Make a generator for (valid) abstract blocks
+- Elaboration abstract blocks into concrete blocks
+- Audit the generators and tests to make sure we cover all the important cases
+
+The following table shows the progress of the work in this area, where the
+symbols have the following meaning:
+
+- :construction:: not started yet
+- :hammer:: work in progress
+- :heavy_check_mark:: done
+
+
+|            | Generators         | Elaborators        | Tests              | Audit          |
+|------------|--------------------|--------------------|--------------------|----------------|
+| Delegation | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :construction: |
+| Update     | :construction:     | :construction:     | :construction:     | :construction: |
+| UTxO       | :hammer:           | :hammer:           | :hammer:           | :construction:               |
+
+
+## Multiple Validation Modes
 _Related to [input-output-hk/ouroboros-network#440](https://github.com/input-output-hk/ouroboros-network/issues/440)_
 
 - We need to be able to run validation with a signal that may have been previously applied
 - There should be three scenarios: NewSignal/NewState, OldSignal/NewState, OldSignal/OldState
 - We should customise which predicates should be run depending on the situation
 
-### Finish work on Byron executable specs
+## Finish work on Byron executable specs
 
 - [Fix HasTypeReps instances for `Tx` and `TxWits`](https://github.com/input-output-hk/cardano-ledger-specs/issues/523)
 - Sync the formal and executable specs
@@ -41,17 +58,17 @@ _Related to [input-output-hk/ouroboros-network#440](https://github.com/input-out
   - [Add property tests for UTxO: no double spending and utxo is inputs minus outputs](https://github.com/input-output-hk/cardano-ledger-specs/issues/263)
 - [Add coverage information in the delegation spec tests](https://github.com/input-output-hk/cardano-ledger-specs/issues/297)
 
-### Audit Executable Spec against Formal Spec
+## Audit Executable Spec against Formal Spec
 
 We should wait until the executable spec is fully implemented to do a full audit
 
-### Performance Optimisation
+## Performance Optimisation
 
 - Profile chain validation and identify performance hot-spots
   - Audit memory-use during a bulk validation (ensure there aren’t any leaks)
   - Ensure that the ledger state does not contain any thunks at each step after applying state update rules
 
-## Work proposals
+# Work proposals
 
 This section contains proposals for future work in cardano ledger, which arise while working on our biweekly springs and can refer to:
 
@@ -60,7 +77,7 @@ This section contains proposals for future work in cardano ledger, which arise w
 
 The proposals described in this section need to be analyzed and prioritized (triaged), so that they can be placed in our high level backlog. Once in this backlog, a proposal can be made part of our milestones.
 
-### Reorganize the Byron ledger rules
+## Reorganize the Byron ledger rules
 
 Each of the chain ledger rules are separated in modules, this allow us to get a nice dependency graph of the rules using `graphmod`:
 
@@ -70,19 +87,19 @@ By having such a dependency graph we can quickly visualize the dependency among 
 
 This task involves reorganizing the ledger rules so that each rule is in its own module, like they are in the chain executable spec.
 
-### Classify the chain and delegation traces
+## Classify the chain and delegation traces
 
 The Byron executable specs do not check the kind of traces that are generated when testing the `CHAIN` and `DELEG` STS's. We should add classification and inspect that we cover the interesting cases.
 
-### Improve the transaction generators
+## Improve the transaction generators
 
 We need to take fees into account in the generators. This means that the generators should take into account the minimum fee, determined via the protocol parameters `a` and `b`. The transaction generators must produce transactions that can cover the minimum fee. This in turn requires that the UTxO has a balance high enough to allow the production of transactions that can cover the minimum fee.
 
-### Select which tests to run
+## Select which tests to run
 
 As our tests grow larger, while developing we do not want to run all the tests in a test suite. Use the functionality provided by `tasty` to select which tests to run via command line arguments. See [this PR](https://github.com/input-output-hk/cardano-ledger/pull/518) for inspiration :smiling_imp:
 
-### Allow an additional state in the trace generator
+## Allow an additional state in the trace generator
 
 In the UTXOW trace generator we need a set of addresses to generate:
 
@@ -91,7 +108,7 @@ In the UTXOW trace generator we need a set of addresses to generate:
 
 At the moment this set of addresses is hardcoded. However it'd be sensible to allow the `initEnvGen` and `sigGen` to take an additional state that allows to pass information that is related to the trace generation algorithm but unrelated to the STS (such as the set of addresses above).
 
-### Investigate how we can specify initial states outside our operational rules
+## Investigate how we can specify initial states outside our operational rules
 
 This requires:
 
@@ -100,20 +117,20 @@ This requires:
 
 For background see [this thread](https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558346452097200) and [this thread](https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558431425131800).
 
-### Create a stylish Haskell configuration and instructions on how to use it
+## Create a stylish Haskell configuration and instructions on how to use it
 
 In order to have consistent formatting of language extensions declarations and module imports we should use stylish Haskell. We can use as inspiration the [configuration used in `cardano-sl`](https://github.com/input-output-hk/cardano-sl/blob/develop/.stylish-haskell.yaml).
 
-### Classify the generators in the Byron executable specs
+## Classify the generators in the Byron executable specs
 
 We have a lot of generators now for environment, states, and signals. We should classify them to make sure we're covering all the interesting cases. We should add tests that use [`cover`](http://hackage.haskell.org/package/hedgehog-1.0/docs/Hedgehog.html#v:cover) to make sure we get the desired coverage for our generated data. This desired coverage depends on the use case of course.
 
-### Make executable specs more robust
+## Make executable specs more robust
 
-#### Add tests to the Relation instances
+### Add tests to the Relation instances
 
 In the STS rules we rely heavily on the `Relation` instances in `byron/ledger/executable-spec/src/Ledger/Core.hs`. These should be tested so that we can detect potential errors as soon as possible.
 
-#### Add more tests for the `typeReps` and `abstracSize` functions
+### Add more tests for the `typeReps` and `abstracSize` functions
 
 We currently don't check that these functions are correctly defined for the types defined in the executable specs. We should add them.
