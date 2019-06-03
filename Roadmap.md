@@ -150,10 +150,6 @@ This requires:
 
 For background see [this thread](https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558346452097200) and [this thread](https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558431425131800).
 
-## Create a stylish Haskell configuration and instructions on how to use it
-
-In order to have consistent formatting of language extensions declarations and module imports we should use stylish Haskell. We can use as inspiration the [configuration used in `cardano-sl`](https://github.com/input-output-hk/cardano-sl/blob/develop/.stylish-haskell.yaml).
-
 ## Classify the generators in the Byron executable specs
 
 We have a lot of generators now for environment, states, and signals. We should classify them to make sure we're covering all the interesting cases. We should add tests that use [`cover`](http://hackage.haskell.org/package/hedgehog-1.0/docs/Hedgehog.html#v:cover) to make sure we get the desired coverage for our generated data. This desired coverage depends on the use case of course.
