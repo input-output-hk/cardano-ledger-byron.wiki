@@ -45,10 +45,6 @@ symbols have the following meaning:
 | UTxO       | :hammer:           | :heavy_check_mark: | :hammer:           | :construction: |
 
 
-These issues belong to this task:
-
-- [Add coverage information in the delegation spec tests](https://github.com/input-output-hk/cardano-ledger-specs/issues/297)
-
 ## Validate Invalid Generated Chains against Full Specification
 
 This task extends our conformance tests to cover the case of invalid chains. Here we want to check that the executable specification and concrete implementation agree on when the validation should fail.
@@ -61,12 +57,63 @@ _Related to [input-output-hk/ouroboros-network#440](https://github.com/input-out
 - There should be three scenarios: NewSignal/NewState, OldSignal/NewState, OldSignal/OldState
 - We should customise which predicates should be run depending on the situation
 
-## Finish work on Byron executable specs
+## Improve the Byron Executable Specifications
 
-- [Fix HasTypeReps instances for `Tx` and `TxWits`](https://github.com/input-output-hk/cardano-ledger-specs/issues/523)
-- Sync the formal and executable specs
-- Revisit how to specify initial rules, and how to encode them in our executable specs
-- Think how to specify global constants in the STS formalism, so that we can test with different values (e.g. test with different values of `k`).
+This task is about improvements in the Byron executable specifications. Unplanned tasks include:
+
+### Align formal and executable specifications
+
+Since the formal and executable specifications were developed in parallel, we
+need to check that the latter conforms to the former. An initial break down of
+this task can be done per rule type:
+
+- [ ] Chain rules
+  - [ ] BUPI
+  - [ ] SIGCNT
+  - [ ] PBFT
+  - [ ] EPOCH
+  - [ ] BHEAD
+  - [ ] BBODY
+  - [ ] CHAIN
+- [ ] Ledger rules
+  - [ ] UTXO
+  - [ ] UTXOW
+  - [ ] UTXOWS
+  - [ ] SDELEG
+  - [ ] ADELEG
+  - [ ] SDELEGS
+  - [ ] ADELEGS
+  - [ ] UPSVV
+  - [ ] UPPVV
+  - [ ] UPV
+  - [ ] UPREG
+  - [ ] ADDVOTE
+  - [ ] UPVOTE
+  - [ ] FADS
+  - [ ] UPEND
+  - [ ] DELEG
+  - [ ] UPIREG
+  - [ ] UPIVOTE
+  - [ ] UPIVOTES
+  - [ ] UPIEND
+  - [ ] UPIEC
+
+### Investigate how we can specify initial states outside our operational rules
+
+This requires:
+
+- coming up with notation for specifying the initial states of the system
+- adapt the STS framework accordingly
+
+For background see [this
+thread](https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558346452097200)
+and [this
+thread](https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558431425131800).
+
+### Think how to specify global constants in the STS formalism
+
+We need to specify global constants in such a way that we can test with
+different values (e.g. test with different values of `k`).
 
 ## Formulate and Implement Properties for our Operational Rules
 
@@ -146,18 +193,6 @@ At the moment this set of addresses is hardcoded. However it'd be sensible to
 allow the `initEnvGen` and `sigGen` to take an additional state that allows to
 pass information that is related to the trace generation algorithm but
 unrelated to the STS (such as the set of addresses above).
-
-## Investigate how we can specify initial states outside our operational rules
-
-This requires:
-
-- coming up with notation for specifying the initial states of the system
-- adapt the STS framework accordingly
-
-For background see [this
-thread](https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558346452097200)
-and [this
-thread](https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558431425131800).
 
 ## Classify the generators in the Byron executable specs
 
