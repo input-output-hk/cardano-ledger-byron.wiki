@@ -162,15 +162,6 @@ The Byron executable specs do not check the kind of traces that are generated
 when testing the `CHAIN` and `DELEG` STS's. We should add classification and
 inspect that we cover the interesting cases.
 
-## Improve the transaction generators
-
-We need to take fees into account in the generators. This means that the
-generators should take into account the minimum fee, determined via the
-protocol parameters `a` and `b`. The transaction generators must produce
-transactions that can cover the minimum fee. This in turn requires that the
-UTxO has a balance high enough to allow the production of transactions that can
-cover the minimum fee.
-
 ## Allow an additional state in the trace generator
 
 In the UTXOW trace generator we need a set of addresses to generate:
