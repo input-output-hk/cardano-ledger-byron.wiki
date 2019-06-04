@@ -122,11 +122,18 @@ own module, like they are in the chain executable spec.
 
 ## Classify the chain and delegation traces
 
-The Byron executable specs do not check the kind of traces that are generated when testing the `CHAIN` and `DELEG` STS's. We should add classification and inspect that we cover the interesting cases.
+The Byron executable specs do not check the kind of traces that are generated
+when testing the `CHAIN` and `DELEG` STS's. We should add classification and
+inspect that we cover the interesting cases.
 
 ## Improve the transaction generators
 
-We need to take fees into account in the generators. This means that the generators should take into account the minimum fee, determined via the protocol parameters `a` and `b`. The transaction generators must produce transactions that can cover the minimum fee. This in turn requires that the UTxO has a balance high enough to allow the production of transactions that can cover the minimum fee.
+We need to take fees into account in the generators. This means that the
+generators should take into account the minimum fee, determined via the
+protocol parameters `a` and `b`. The transaction generators must produce
+transactions that can cover the minimum fee. This in turn requires that the
+UTxO has a balance high enough to allow the production of transactions that can
+cover the minimum fee.
 
 ## Allow an additional state in the trace generator
 
@@ -135,7 +142,10 @@ In the UTXOW trace generator we need a set of addresses to generate:
 - an initial UTxO
 - transactions
 
-At the moment this set of addresses is hardcoded. However it'd be sensible to allow the `initEnvGen` and `sigGen` to take an additional state that allows to pass information that is related to the trace generation algorithm but unrelated to the STS (such as the set of addresses above).
+At the moment this set of addresses is hardcoded. However it'd be sensible to
+allow the `initEnvGen` and `sigGen` to take an additional state that allows to
+pass information that is related to the trace generation algorithm but
+unrelated to the STS (such as the set of addresses above).
 
 ## Investigate how we can specify initial states outside our operational rules
 
@@ -144,14 +154,23 @@ This requires:
 - coming up with notation for specifying the initial states of the system
 - adapt the STS framework accordingly
 
-For background see [this thread](https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558346452097200) and [this thread](https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558431425131800).
+For background see [this
+thread](https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558346452097200)
+and [this
+thread](https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558431425131800).
 
 ## Classify the generators in the Byron executable specs
 
-We have a lot of generators now for environment, states, and signals. We should classify them to make sure we're covering all the interesting cases. We should add tests that use [`cover`](http://hackage.haskell.org/package/hedgehog-1.0/docs/Hedgehog.html#v:cover) to make sure we get the desired coverage for our generated data. This desired coverage depends on the use case of course.
+We have a lot of generators now for environment, states, and signals. We should
+classify them to make sure we're covering all the interesting cases. We should
+add tests that use
+[`cover`](http://hackage.haskell.org/package/hedgehog-1.0/docs/Hedgehog.html#v:cover)
+to make sure we get the desired coverage for our generated data. This desired
+coverage depends on the use case of course.
 
 ## Make executable specs more robust
 
 ### Add more tests for the `typeReps` and `abstracSize` functions
 
-We currently don't check that these functions are correctly defined for the types defined in the executable specs. We should add them.
+We currently don't check that these functions are correctly defined for the
+types defined in the executable specs. We should add them.
