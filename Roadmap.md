@@ -5,8 +5,8 @@ The tasks detailed in the following sections are broadly prioritized.
 - :hammer: [Validate Valid Generated Chains against Full Specification](#validate-valid-generated-chains-against-full-specification)
 - :hammer: [Validate Invalid Generated Chains against Full Specification](#validate-invalid-generated-chains-against-full-specification)
 - :hammer: [Multiple Validation Modes](#multiple-validation-modes)
-- :hammer: [Finish work on Byron executable specs](#finish-work-on-byron-executable-specs)
-- :construction: [Audit Executable Spec against Formal Spec](#audit-executable-spec-against-formal-spec)
+- :hammer: [Improve the Byron Executable Specifications](#improve-the-byron-executable-specifications)
+- :hammer: [Formulate and Implement Properties for our Operational Rules](#formulate-and-implement-properties-for-our-operational-rules)
 - :construction: [Performance Optimisation](#performance-optimisation)
 
 ## Validate Valid Generated Chains against Full Specification
@@ -125,17 +125,6 @@ properties.
 - [every valid protocol update allows to produce new blocks](https://github.com/input-output-hk/cardano-ledger-specs/issues/287)
 - [utxo and transaction outputs must be disjoint](https://github.com/input-output-hk/cardano-ledger-specs/issues/284)
 - [no double spending and utxo is inputs minus outputs](https://github.com/input-output-hk/cardano-ledger-specs/issues/263)
-
-
-## Audit Executable Specification against Formal Specification
-
-We should check that the executable specification matches its formal
-counterpart.
-
-- Audit Delegation rules
-- Audit Update rules
-- Audit UTXO rules
-
 
 ## Performance Optimisation
 
