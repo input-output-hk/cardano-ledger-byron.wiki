@@ -120,11 +120,14 @@ different values (e.g. test with different values of `k`).
 To make sure our rules are sound we should test them against some desirable
 properties.
 
-- [formulate properties for the different transition systems](https://github.com/input-output-hk/cardano-ledger-specs/issues/481)
-- [delegation certificates cannot be replayed](https://github.com/input-output-hk/cardano-ledger-specs/issues/511)
-- [every valid protocol update allows to produce new blocks](https://github.com/input-output-hk/cardano-ledger-specs/issues/287)
-- [utxo and transaction outputs must be disjoint](https://github.com/input-output-hk/cardano-ledger-specs/issues/284)
-- [no double spending and utxo is inputs minus outputs](https://github.com/input-output-hk/cardano-ledger-specs/issues/263)
+- Delegation:
+  - [delegation certificates cannot be replayed](https://github.com/input-output-hk/cardano-ledger-specs/issues/511)
+  - genesis keys can delegate at most once per-epoch
+- Update
+  - [every valid protocol update allows to produce new blocks](https://github.com/input-output-hk/cardano-ledger-specs/issues/287)
+- UTxO
+  - [utxo and transaction outputs must be disjoint](https://github.com/input-output-hk/cardano-ledger-specs/issues/284)
+  - [no double spending and utxo is inputs minus outputs](https://github.com/input-output-hk/cardano-ledger-specs/issues/263)
 
 ## Performance Optimisation
 
