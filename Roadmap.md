@@ -189,3 +189,7 @@ coverage depends on the use case of course.
 
 We currently don't check that these functions are correctly defined for the
 types defined in the executable specs. We should add them.
+
+- [Fix HasTypeReps instances for Tx and TxWits](https://github.com/input-output-hk/cardano-ledger-specs/issues/523)
+- [Test HasTypeReps instances and Size functions for Block/Header/Body types](https://github.com/input-output-hk/cardano-ledger-specs/issues/563)
+- [Test HasTypeReps instance for UProp](https://github.com/input-output-hk/cardano-ledger-specs/issues/564)
