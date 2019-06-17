@@ -192,3 +192,11 @@ coverage depends on the use case of course.
 
 We currently don't check that these functions are correctly defined for the
 types defined in the executable specs. We should add them.
+
+- [Fix HasTypeReps instances for Tx and TxWits](https://github.com/input-output-hk/cardano-ledger-specs/issues/523)
+- [Test HasTypeReps instances and Size functions for Block/Header/Body types](https://github.com/input-output-hk/cardano-ledger-specs/issues/563)
+- [Test HasTypeReps instance for UProp](https://github.com/input-output-hk/cardano-ledger-specs/issues/564)
+
+### Add tests to the Relation instances
+
+In the STS rules we rely heavily on the Relation instances in byron/ledger/executable-spec/src/Ledger/Core.hs. These should be tested so that we can detect potential errors as soon as possible: [Test Relation instances](https://github.com/input-output-hk/cardano-ledger-specs/issues/536)
