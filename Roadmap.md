@@ -47,8 +47,15 @@ symbols have the following meaning:
 
 ## Validate Invalid Generated Chains against Full Specification
 
-This task extends our conformance tests to cover the case of invalid chains. Here we want to check that the executable specification and concrete implementation agree on when the validation should fail.
+This task extends our conformance tests to cover the case of invalid chains.
+Here we want to check that the executable specification and concrete
+implementation agree on when the validation should fail.
 
+|            | Invalid Generators | Tests          | Audit          |
+|------------|--------------------|----------------|----------------|
+| Delegation | :construction:     | :construction: | :construction: |
+| Update     | :construction:     | :construction: | :construction: |
+| UTxO       | :construction:     | :construction: | :construction: |
 
 ## Multiple Validation Modes
 _Related to [input-output-hk/ouroboros-network#440](https://github.com/input-output-hk/ouroboros-network/issues/440)_
