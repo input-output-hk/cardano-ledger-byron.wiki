@@ -75,35 +75,10 @@ need to check that the latter conforms to the former. An initial break down of
 this task can be done per rule type:
 
 - [ ] Chain rules
-  - [ ] BUPI
-  - [ ] SIGCNT
-  - [ ] PBFT
-  - [ ] EPOCH
-  - [ ] BHEAD
-  - [ ] BBODY
-  - [ ] CHAIN
 - [ ] Ledger rules
-  - [ ] UTXO
-  - [ ] UTXOW
-  - [ ] UTXOWS
-  - [ ] SDELEG
-  - [ ] ADELEG
-  - [ ] SDELEGS
-  - [ ] ADELEGS
-  - [ ] UPSVV
-  - [ ] UPPVV
-  - [ ] UPV
-  - [ ] UPREG
-  - [ ] ADDVOTE
-  - [ ] UPVOTE
-  - [ ] FADS
-  - [ ] UPEND
-  - [ ] DELEG
-  - [ ] UPIREG
-  - [ ] UPIVOTE
-  - [ ] UPIVOTES
-  - [ ] UPIEND
-  - [ ] UPIEC
+  - [ ] UTxO
+  - [ ] Delegation
+  - [ ] Update
 
 ### Investigate how we can specify initial states outside our operational rules
 
