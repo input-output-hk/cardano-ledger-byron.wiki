@@ -41,7 +41,7 @@ symbols have the following meaning:
 |            | Generators         | Elaborators        | Tests              | Audit          |
 |------------|--------------------|--------------------|--------------------|----------------|
 | Delegation | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :construction: |
-| Update     | :construction:     | :construction:     | :construction:     | :construction: |
+| Update     | :hammer:           | :construction:     | :construction:     | :construction: |
 | UTxO       | :hammer:           | :heavy_check_mark: | :hammer:           | :construction: |
 
 
