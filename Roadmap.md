@@ -141,12 +141,6 @@ executable specs.
 This task involves reorganizing the ledger rules so that each rule is in its
 own module, like they are in the chain executable spec.
 
-## Classify the chain and delegation traces
-
-The Byron executable specs do not check the kind of traces that are generated
-when testing the `CHAIN` and `DELEG` STS's. We should add classification and
-inspect that we cover the interesting cases.
-
 ## Allow an additional state in the trace generator
 
 In the UTXOW trace generator we need a set of addresses to generate:
