@@ -61,7 +61,8 @@ iterations (by making them part of a milestone).
     Each of the chain ledger rules are separated in modules, this allow us to
     get a nice dependency graph of the rules using `graphmod`:
 
-    <img src=https://i.imgur.com/PZpuDGY.png width=400/>
+    #+ATTR_HTML: :width 400
+    [[https://i.imgur.com/PZpuDGY.png]]
 
     By having such a dependency graph we can quickly visualize the dependency
     among the rules, which helps breaking down work that affects a large
