@@ -1,0 +1,84 @@
+#+PRIORITIES: A E D
+* Work proposals for next iterations
+
+This section contains proposals for future work in cardano ledger, which arise
+while working on our biweekly springs and can refer to:
+
+- crucial tasks that need to be addressed
+- improvements (e.g. re-design or refactoring)
+- new features
+
+The tasks described in this section need to be analyzed and prioritized
+(triaged) on a bi-weekly basis, so that they can be addressed in one of our
+iterations (by making them part of a milestone).
+
+*** [#A] Add update payload to the chain traces
+    Related issues
+    - https://github.com/input-output-hk/cardano-ledger-specs/issues/584
+
+*** [#B] TMNT: Trace Mutators for Nifty Tests
+    There might be some errors in our rules (either in the formal ones or
+    in their implementation), so we want to detect this as soon as possible.
+
+*** [#B] Trace length aware environment generators
+    We need this since otherwise we cannot generate traces that make sense.
+    For instance we might be choosing a very high value of ~k~ for a small
+    trace. So we won't see any stable blocks or epoch changes.
+
+*** [#B] Properties of UTxO
+    - https://github.com/input-output-hk/cardano-ledger-specs/issues/284
+    - https://github.com/input-output-hk/cardano-ledger-specs/issues/263
+
+*** [#C] Merge update-confirmation and adoption thresholds
+    - Confirmed. We only need one threshold.
+
+*** [#D] Development process
+    - Check stylish haskell on CI: do not block merging. But provide warnings
+      (for the PR author and reviewers).
+    - Check hlint on CI: also don't block merging.
+
+*** [#E] Look for optimization in the Byron rules (hmmm, very optional)
+    - Can't BVS be a map from genesis keys to block versions? In that way
+      we make sure we don't have a key endorsing multiple versions of a
+      protocol.
+
+*** [#E] Remove tuples and lenses
+    We should remove the use of:
+    - tuples
+    - lenses
+
+    Why:
+    - Since we're using (composable) operational rules, we don't need to
+      look into a nested state and update it.
+    - Fewer dependencies
+    - Named field puns work better.
+    - Lenses put formal spec and executable spec further from each other.
+    - Tuples cause compilation errors difficult to understand.
+    - Tuples are unwieldy.
+
+*** Reorganize the Byron ledger rules
+
+    Each of the chain ledger rules are separated in modules, this allow us to
+    get a nice dependency graph of the rules using `graphmod`:
+
+    <img src=https://i.imgur.com/PZpuDGY.png width=400/>
+
+    By having such a dependency graph we can quickly visualize the dependency
+    among the rules, which helps breaking down work that affects a large
+    portion of the rules, for instance writing properties for them, or syncing
+    formal and executable specs.
+
+    This task involves reorganizing the ledger rules so that each rule is in
+    its own module, like they are in the chain executable spec.
+
+*** Allow an additional state in the trace generator
+
+    In the UTXOW trace generator we need a set of addresses to generate:
+
+    - an initial UTxO
+    - transactions
+
+    At the moment this set of addresses is hardcoded. However it'd be sensible
+    to allow the `initEnvGen` and `sigGen` to take an additional state that
+    allows to pass information that is related to the trace generation
+    algorithm but unrelated to the STS (such as the set of addresses above).
