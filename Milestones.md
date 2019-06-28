@@ -2,6 +2,11 @@
 
 ## Weeks 25-26 2019:
 
+- [Write UPDATE traces generators - Weeks 25 - 26](https://github.com/input-output-hk/cardano-ledger-specs/milestone/21)
+- [Executable Specs Testing - Weeks 25 - 26](https://github.com/input-output-hk/cardano-ledger-specs/milestone/19)
+- [Development Workflow Improvements - Weeks
+  25-26](https://github.com/input-output-hk/cardano-ledger-specs/milestone/20)
+
 ## Weeks 23-24 2019:
 
 - [Consensus/Ledger Interface Additions](https://github.com/input-output-hk/cardano-ledger/milestone/16)

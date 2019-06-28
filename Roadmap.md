@@ -103,7 +103,7 @@ To make sure our rules are sound we should test them against some desirable
 properties.
 
 - Delegation:
-  - [delegation certificates cannot be replayed](https://github.com/input-output-hk/cardano-ledger-specs/issues/511)
+  - [~delegation certificates cannot be replayed~](https://github.com/input-output-hk/cardano-ledger-specs/issues/511)
   - genesis keys can delegate at most once per-epoch
 - Update
   - [every valid protocol update allows to produce new blocks](https://github.com/input-output-hk/cardano-ledger-specs/issues/287)
