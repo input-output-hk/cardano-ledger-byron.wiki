@@ -152,27 +152,3 @@ At the moment this set of addresses is hardcoded. However it'd be sensible to
 allow the `initEnvGen` and `sigGen` to take an additional state that allows to
 pass information that is related to the trace generation algorithm but
 unrelated to the STS (such as the set of addresses above).
-
-## Classify the generators in the Byron executable specs
-
-We have a lot of generators now for environment, states, and signals. We should
-classify them to make sure we're covering all the interesting cases. We should
-add tests that use
-[`cover`](http://hackage.haskell.org/package/hedgehog-1.0/docs/Hedgehog.html#v:cover)
-to make sure we get the desired coverage for our generated data. This desired
-coverage depends on the use case of course.
-
-## Make executable specs more robust
-
-### Add more tests for the `typeReps` and `abstracSize` functions
-
-We currently don't check that these functions are correctly defined for the
-types defined in the executable specs. We should add them.
-
-- [Fix HasTypeReps instances for Tx and TxWits](https://github.com/input-output-hk/cardano-ledger-specs/issues/523)
-- [Test HasTypeReps instances and Size functions for Block/Header/Body types](https://github.com/input-output-hk/cardano-ledger-specs/issues/563)
-- [Test HasTypeReps instance for UProp](https://github.com/input-output-hk/cardano-ledger-specs/issues/564)
-
-### Add tests to the Relation instances
-
-In the STS rules we rely heavily on the Relation instances in byron/ledger/executable-spec/src/Ledger/Core.hs. These should be tested so that we can detect potential errors as soon as possible: [Test Relation instances](https://github.com/input-output-hk/cardano-ledger-specs/issues/536)
