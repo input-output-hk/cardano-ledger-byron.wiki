@@ -1,7 +1,7 @@
 #+TITLE: Byron: Next Iterations
 #+PRIORITIES: A E D
 
-* Work proposals for next iterations
+* Byron: Next Iterations
 
 This page contains list of tasks that should be carried out to deliver the
 Byron ledger to mainnet. There are three main tasks that need to be completed:
