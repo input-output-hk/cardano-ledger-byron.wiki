@@ -1,4 +1,6 @@
-#+PRIORITIES: A E D
+#+PRIORITIES: A E E
+#+STARTUP: hidestars
+#+STARTUP: odd
 
 * Incomplete Tasks
 
@@ -41,7 +43,7 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
     tests. For instance:
 
     - How many epoch changes are we generating?
-    - How many epoch changes are we generating?
+    - How many protocol version are we generating?
     - What is the delegation churn? (i.e. how many times a given key changes
       its delegate)
 
@@ -51,7 +53,7 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
     needed since we do not want to generate the same number of delegation
     certificates or update proposals as in the ledger tests.
 
-*** [#B] Make environment generators trace length aware
+*** [#A] Make environment generators trace length aware
     We need this since otherwise we cannot generate traces that make sense.
     For instance we might be choosing a very high value of ~k~ for a small
     trace. So we won't see any stable blocks or epoch changes.
@@ -72,11 +74,11 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
 
 *** [#E] Look for optimization in the Byron rules
     Some examples:
-    - Can't ~BVS~ be a map from genesis keys to block versions? In that way
+    - Can't ~bvs~ be a map from genesis keys to block versions? In that way
       we make sure we don't have a key endorsing multiple versions of a
       protocol.
 
-*** [#E] Remove tuples and lenses
+*** [#D] Remove tuples and lenses
     We should remove the use of:
     - tuples
     - lenses
@@ -117,3 +119,29 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
     to allow the `initEnvGen` and `sigGen` to take an additional state that
     allows to pass information that is related to the trace generation
     algorithm but unrelated to the STS (such as the set of addresses above).
+
+*** [#E] Align formal and executable specifications
+
+    Since the formal and executable specifications were developed in parallel, we
+    need to check that the latter conforms to the former. An initial break down of
+    this task can be done per rule type:
+
+    - [ ] Chain rules
+    - [ ] Ledger rules
+      - [ ] UTxO
+      - [ ] Delegation
+      - [ ] Update
+
+*** [#E] Investigate how we can specify initial states outside our operational rules
+
+    This requires:
+
+    - coming up with notation for specifying the initial states of the system
+    - adapt the STS framework accordingly
+
+    For background see [[https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558346452097200][this thread]] and [[https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558431425131800][this thread]].
+
+*** [#E] Investigate how to specify global constants in the STS formalism
+
+    We need to specify global constants in such a way that we can test with
+    different values (e.g. test with different values of ~k~).

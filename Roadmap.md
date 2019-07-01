@@ -64,39 +64,6 @@ _Related to [input-output-hk/ouroboros-network#440](https://github.com/input-out
 - There should be three scenarios: NewSignal/NewState, OldSignal/NewState, OldSignal/OldState
 - We should customise which predicates should be run depending on the situation
 
-## Improve the Byron Executable Specifications
-
-This task is about improvements in the Byron executable specifications. Unplanned tasks include:
-
-### Align formal and executable specifications
-
-Since the formal and executable specifications were developed in parallel, we
-need to check that the latter conforms to the former. An initial break down of
-this task can be done per rule type:
-
-- [ ] Chain rules
-- [ ] Ledger rules
-  - [ ] UTxO
-  - [ ] Delegation
-  - [ ] Update
-
-### Investigate how we can specify initial states outside our operational rules
-
-This requires:
-
-- coming up with notation for specifying the initial states of the system
-- adapt the STS framework accordingly
-
-For background see [this
-thread](https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558346452097200)
-and [this
-thread](https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558431425131800).
-
-### Think how to specify global constants in the STS formalism
-
-We need to specify global constants in such a way that we can test with
-different values (e.g. test with different values of `k`).
-
 ## Formulate and Implement Properties for our Operational Rules
 
 To make sure our rules are sound we should test them against some desirable
