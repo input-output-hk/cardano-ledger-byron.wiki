@@ -24,7 +24,7 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
     by modifying the ~HasTrace~ instance for ~CHAIN~.
 
     Related issues:
-    - https://github.com/input-output-hk/cardano-ledger-specs/issues/584
+    - [[https://github.com/input-output-hk/cardano-ledger-specs/issues/584][Generate delegation and update payload occasionally]]
 
 *** [#A] Write elaborators for update payload
     For our conformance tests, we need to translate abstract update payload to
