@@ -30,12 +30,27 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
     For our conformance tests, we need to translate abstract update payload to
     concrete update payload.
 
-*** [#B] Add support for mutating traces
+*** [#A] Add support for mutating traces
     For background see [[https://github.com/input-output-hk/cardano-ledger-specs/issues/604][this issue]].
 
     We need to give this some priority, as there might be some errors in our
     rules (either in the formal ones or in their implementation), so we want to
     detect this as soon as possible.
+
+*** [#A] Write ~CHAIN~ coverage tests
+    We need to make sure we're covering important test cases in our conformance
+    tests. For instance:
+
+    - How many epoch changes are we generating?
+    - How many epoch changes are we generating?
+    - What is the delegation churn? (i.e. how many times a given key changes
+      its delegate)
+
+
+    For the coverage tests we can also take the coverage tests defined for the
+    ledger, and *adapt them* to the ~CHAIN~ transition system. Adaptation is
+    needed since we do not want to generate the same number of delegation
+    certificates or update proposals as in the ledger tests.
 
 *** [#B] Make environment generators trace length aware
     We need this since otherwise we cannot generate traces that make sense.
