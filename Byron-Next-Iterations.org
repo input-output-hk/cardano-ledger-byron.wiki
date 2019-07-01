@@ -1,4 +1,3 @@
-#+TITLE: Byron: Next Iterations
 #+PRIORITIES: A E D
 
 * Incomplete Tasks
