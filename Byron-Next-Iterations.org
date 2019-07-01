@@ -3,15 +3,21 @@
 
 * Work proposals for next iterations
 
-This page contains list of tasks
+This page contains list of tasks that should be carried out to deliver the
+Byron ledger to mainnet. There are three main tasks that need to be completed:
 
-- crucial tasks that need to be addressed
-- improvements (e.g. re-design or refactoring)
-- new features
+1. Conformance tests of valid chains: every valid chain generated according to
+   the rules defined in the [[https://hydra.iohk.io/job/Cardano/cardano-ledger-specs/byronChainSpec/latest/download-by-type/doc-pdf/blockchain-spec][formal specification]] should be valid according to
+   the actual implementation.
+2. Conformance tests of invalid chains: every invalid chain generated according
+   to the formal specification should be rejected by the actual implementation.
+3. Property tests for the transition system: the formal specification meets
+   certain correctness criteria: e.g. no-double spending is possible,
+   delegation certificates cannot be replayed, etc.
 
-The tasks described in this section need to be analyzed and prioritized
-(triaged) on a bi-weekly basis, so that they can be addressed in one of our
-iterations (by making them part of a milestone).
+The sub-tasks described in the following sections belong to the three main
+tasks described above. These tasks are prioritized every two weeks, and
+included in milestones.
 
 *** [#A] Add update payload to the chain traces
     Related issues
