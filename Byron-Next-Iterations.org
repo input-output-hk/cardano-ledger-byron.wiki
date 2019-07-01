@@ -1,9 +1,9 @@
-#+TITLE: Next Iterations
+#+TITLE: Byron: Next Iterations
 #+PRIORITIES: A E D
+
 * Work proposals for next iterations
 
-This section contains proposals for future work in cardano ledger, which arise
-while working on our biweekly springs and can refer to:
+This page contains list of tasks
 
 - crucial tasks that need to be addressed
 - improvements (e.g. re-design or refactoring)
@@ -57,7 +57,7 @@ iterations (by making them part of a milestone).
     - Tuples cause compilation errors difficult to understand.
     - Tuples are unwieldy.
 
-*** Reorganize the Byron ledger rules
+*** [#E] Reorganize the Byron ledger rules
 
     Each of the chain ledger rules are separated in modules, this allow us to
     get a nice dependency graph of the rules using `graphmod`:
@@ -73,7 +73,7 @@ iterations (by making them part of a milestone).
     This task involves reorganizing the ledger rules so that each rule is in
     its own module, like they are in the chain executable spec.
 
-*** Allow an additional state in the trace generator
+*** [#E] Allow an additional state in the trace generator
 
     In the UTXOW trace generator we need a set of addresses to generate:
 
