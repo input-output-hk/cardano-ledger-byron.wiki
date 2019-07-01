@@ -17,35 +17,48 @@ Byron ledger to mainnet. There are three main tasks that need to be completed:
 
 The sub-tasks described in the following sections belong to the three main
 tasks described above. These tasks are prioritized every two weeks, and
-included in milestones.
+included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
 
 *** [#A] Add update payload to the chain traces
-    Related issues
+    Currently, the ~CHAIN~ traces have no update payload. We need to add this,
+    by modifying the ~HasTrace~ instance for ~CHAIN~.
+
+    Related issues:
     - https://github.com/input-output-hk/cardano-ledger-specs/issues/584
 
-*** [#B] TMNT: Trace Mutators for Nifty Tests
-    There might be some errors in our rules (either in the formal ones or
-    in their implementation), so we want to detect this as soon as possible.
+*** [#A] Write elaborators for update payload
+    For our conformance tests, we need to translate abstract update payload to
+    concrete update payload.
 
-*** [#B] Trace length aware environment generators
+*** [#B] Add support for mutating traces
+    For background see [[https://github.com/input-output-hk/cardano-ledger-specs/issues/604][this issue]].
+
+    We need to give this some priority, as there might be some errors in our
+    rules (either in the formal ones or in their implementation), so we want to
+    detect this as soon as possible.
+
+*** [#B] Make environment generators trace length aware
     We need this since otherwise we cannot generate traces that make sense.
     For instance we might be choosing a very high value of ~k~ for a small
     trace. So we won't see any stable blocks or epoch changes.
 
-*** [#B] Properties of UTxO
+*** [#B] Specify and test properties of UTxO
     - https://github.com/input-output-hk/cardano-ledger-specs/issues/284
     - https://github.com/input-output-hk/cardano-ledger-specs/issues/263
 
 *** [#C] Merge update-confirmation and adoption thresholds
-    - Confirmed. We only need one threshold.
+    We can have a single threshold to be used for confirmation and adoption.
+    Having this reduces the space of possibilities we need to test, and
+    simplifies the update mechanism further.
 
-*** [#D] Development process
+*** [#D] Check stylish-haskell and hlint on CI
     - Check stylish haskell on CI: do not block merging. But provide warnings
       (for the PR author and reviewers).
     - Check hlint on CI: also don't block merging.
 
-*** [#E] Look for optimization in the Byron rules (hmmm, very optional)
-    - Can't BVS be a map from genesis keys to block versions? In that way
+*** [#E] Look for optimization in the Byron rules
+    Some examples:
+    - Can't ~BVS~ be a map from genesis keys to block versions? In that way
       we make sure we don't have a key endorsing multiple versions of a
       protocol.
 
