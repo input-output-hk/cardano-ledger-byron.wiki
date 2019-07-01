@@ -72,12 +72,6 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
       (for the PR author and reviewers).
     - Check hlint on CI: also don't block merging.
 
-*** [#E] Look for optimization in the Byron rules
-    Some examples:
-    - Can't ~bvs~ be a map from genesis keys to block versions? In that way
-      we make sure we don't have a key endorsing multiple versions of a
-      protocol.
-
 *** [#D] Remove tuples and lenses
     We should remove the use of:
     - tuples
@@ -92,10 +86,16 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
     - Tuples cause compilation errors difficult to understand.
     - Tuples are unwieldy.
 
+*** [#E] Look for optimization in the Byron rules
+    Some examples:
+    - Can't ~bvs~ be a map from genesis keys to block versions? In that way
+      we make sure we don't have a key endorsing multiple versions of a
+      protocol.
+
 *** [#E] Reorganize the Byron ledger rules
 
     Each of the chain ledger rules are separated in modules, this allow us to
-    get a nice dependency graph of the rules using `graphmod`:
+    get a nice dependency graph of the rules using ~graphmod~:
 
     #+ATTR_HTML: :width 400
     [[https://i.imgur.com/PZpuDGY.png]]
@@ -116,7 +116,7 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
     - transactions
 
     At the moment this set of addresses is hardcoded. However it'd be sensible
-    to allow the `initEnvGen` and `sigGen` to take an additional state that
+    to allow the ~initEnvGen~ and ~sigGen~ to take an additional state that
     allows to pass information that is related to the trace generation
     algorithm but unrelated to the STS (such as the set of addresses above).
 
