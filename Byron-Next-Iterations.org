@@ -58,6 +58,9 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
     For instance we might be choosing a very high value of ~k~ for a small
     trace. So we won't see any stable blocks or epoch changes.
 
+    Related issues:
+    - [[https://github.com/input-output-hk/cardano-ledger-specs/issues/617][Generate an initial environment as a function of the trace size]]
+
 *** [#B] Specify and test properties of UTxO
     - https://github.com/input-output-hk/cardano-ledger-specs/issues/284
     - https://github.com/input-output-hk/cardano-ledger-specs/issues/263

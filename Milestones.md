@@ -1,5 +1,10 @@
 # Milestones
 
+## Weeks 27-28 2019:
+
+- [Conformance Tests with Full Ledger](https://github.com/input-output-hk/cardano-ledger/milestone/20)
+- [Initial support for invalid signals and traces generation](https://github.com/input-output-hk/cardano-ledger-specs/milestone/24)
+
 ## Weeks 25-26 2019:
 
 - [Write UPDATE traces generators - Weeks 25 - 26](https://github.com/input-output-hk/cardano-ledger-specs/milestone/21)
