@@ -20,55 +20,12 @@ The sub-tasks described in the following sections belong to the three main
 tasks described above. These tasks are prioritized every two weeks, and
 included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
 
-*** [#A] Add update payload to the chain traces
-    Currently, the ~CHAIN~ traces have no update payload. We need to add this,
-    by modifying the ~HasTrace~ instance for ~CHAIN~.
-
-    Related issues:
-    - [[https://github.com/input-output-hk/cardano-ledger-specs/issues/584][Generate delegation and update payload occasionally]]
-
-*** [#A] Write elaborators for update payload
-    For our conformance tests, we need to translate abstract update payload to
-    concrete update payload.
-
 *** [#A] Add support for mutating traces
     For background see [[https://github.com/input-output-hk/cardano-ledger-specs/issues/604][this issue]].
 
     We need to give this some priority, as there might be some errors in our
     rules (either in the formal ones or in their implementation), so we want to
     detect this as soon as possible.
-
-*** [#A] Write ~CHAIN~ coverage tests
-    We need to make sure we're covering important test cases in our conformance
-    tests. For instance:
-
-    - How many epoch changes are we generating?
-    - How many protocol version are we generating?
-    - What is the delegation churn? (i.e. how many times a given key changes
-      its delegate)
-
-
-    For the coverage tests we can also take the coverage tests defined for the
-    ledger, and *adapt them* to the ~CHAIN~ transition system. Adaptation is
-    needed since we do not want to generate the same number of delegation
-    certificates or update proposals as in the ledger tests.
-
-*** [#A] Make environment generators trace length aware
-    We need this since otherwise we cannot generate traces that make sense.
-    For instance we might be choosing a very high value of ~k~ for a small
-    trace. So we won't see any stable blocks or epoch changes.
-
-    Related issues:
-    - [[https://github.com/input-output-hk/cardano-ledger-specs/issues/617][Generate an initial environment as a function of the trace size]]
-
-*** [#B] Specify and test properties of UTxO
-    - https://github.com/input-output-hk/cardano-ledger-specs/issues/284
-    - https://github.com/input-output-hk/cardano-ledger-specs/issues/263
-
-*** [#C] Merge update-confirmation and adoption thresholds
-    We can have a single threshold to be used for confirmation and adoption.
-    Having this reduces the space of possibilities we need to test, and
-    simplifies the update mechanism further.
 
 *** [#D] Check stylish-haskell and hlint on CI
     - Check stylish haskell on CI: do not block merging. But provide warnings
