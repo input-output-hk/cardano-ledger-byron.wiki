@@ -43,6 +43,8 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
     - Fewer dependencies
     - Named field puns work better.
     - Lenses put formal spec and executable spec further from each other.
+    - We're using template Haskell for making lenses.
+      - Template haskell breaks search though tags.
     - Tuples cause compilation errors difficult to understand.
     - Tuples are unwieldy.
 
