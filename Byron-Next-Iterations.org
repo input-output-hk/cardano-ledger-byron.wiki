@@ -27,7 +27,12 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
     rules (either in the formal ones or in their implementation), so we want to
     detect this as soon as possible.
 
-*** [#A] Verify the time-travel property
+*** [#A] Align executable spec for chain rules
+    At the moment this is a mess, which makes planning hard since every time
+    we're working on an issue we have to fix random stuff in the executable
+    spec.
+
+*** [#B] Verify the time-travel property
 
 ***** Add (failing) test for the time-travel property
 
