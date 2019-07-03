@@ -27,6 +27,11 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
     rules (either in the formal ones or in their implementation), so we want to
     detect this as soon as possible.
 
+*** [#A] Verify the time-travel property
+
+***** Add (failing) test for the time-travel property
+
+***** Adapt the spec to satisfy the time-travel property
 *** [#D] Check stylish-haskell and hlint on CI
     - Check stylish haskell on CI: do not block merging. But provide warnings
       (for the PR author and reviewers).
