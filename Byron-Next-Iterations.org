@@ -27,10 +27,21 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
     rules (either in the formal ones or in their implementation), so we want to
     detect this as soon as possible.
 
-*** [#A] Align executable spec for chain rules
+*** [#A] Align formal and executable specifications
+
     At the moment this is a mess, which makes planning hard since every time
     we're working on an issue we have to fix random stuff in the executable
     spec.
+
+    Since the formal and executable specifications were developed in parallel, we
+    need to check that the latter conforms to the former. An initial break down of
+    this task can be done per rule type:
+
+    - [ ] Chain rules
+    - [ ] Ledger rules
+      - [ ] UTxO
+      - [ ] Delegation
+      - [ ] Update
 
 *** [#B] Verify the time-travel property
 
@@ -91,18 +102,6 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
     to allow the ~initEnvGen~ and ~sigGen~ to take an additional state that
     allows to pass information that is related to the trace generation
     algorithm but unrelated to the STS (such as the set of addresses above).
-
-*** [#E] Align formal and executable specifications
-
-    Since the formal and executable specifications were developed in parallel, we
-    need to check that the latter conforms to the former. An initial break down of
-    this task can be done per rule type:
-
-    - [ ] Chain rules
-    - [ ] Ledger rules
-      - [ ] UTxO
-      - [ ] Delegation
-      - [ ] Update
 
 *** [#E] Investigate how we can specify initial states outside our operational rules
 
