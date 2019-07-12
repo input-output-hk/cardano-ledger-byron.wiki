@@ -116,3 +116,57 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
 
     We need to specify global constants in such a way that we can test with
     different values (e.g. test with different values of ~k~).
+
+*** Time travel property
+    This will require adaptations in several places, from specs up to actual
+    implementation. I don't know whether it might impact consensus as well.
+
+*** Support invalid signals in trace
+    A trace should contain predicate failures. The traces we have at the moment
+    should be a specialization of more general traces with failures.
+
+*** Conformance tests are taking very long 6~10 minutes!
+    We need to profile them!
+
+*** Sync Byron implementation with formal spec!
+
+*** Fix UTxO part of the executable model and implementation
+    At the moment we're applying the transactions in the reverse order. But it
+    all works because we perform:
+
+    #+BEGIN_SRC haskell
+    reverse $ abstractBlock ^. Abstract.bBody . Abstract.bUtxo
+    #+END_SRC
+
+    in ~Test.Cardano.Chain.Elaboration.Block~.
+
+*** Move the protocol version from the abstract block body into the header
+    At the moment we have:
+
+    #+BEGIN_SRC haskell
+
+      data BlockBody
+        = BlockBody
+        { _bDCerts     :: [DCert]
+        -- ^ Delegation certificates
+        , _bUtxo       :: [TxWits]
+        -- ^ UTxO payload
+        , _bUpdProp    :: Maybe UProp
+        -- ^ Update proposal payload
+        , _bUpdVotes   :: [Vote]
+        -- ^ Update votes payload
+        , _bProtVer    :: ProtVer
+        -- ^ Protocol version
+        } deriving (Generic, Show)
+
+    #+END_SRC
+
+    This should be in the block body.
+
+*** ProtVer should be a product of Word64
+    Instead of naturals. Otherwise we need to handle potential overflows when
+    elaborating.
+
+    Moreover, shouldn't we pack them?
+
+*** Audit data structure memory optimizations
