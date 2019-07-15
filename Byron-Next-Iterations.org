@@ -44,6 +44,8 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
       - [ ] Update
 
 *** [#B] Verify the time-travel property
+    This will require adaptations in several places, from specs up to actual
+    implementation. I don't know whether it might impact consensus as well.
 
 ***** Add (failing) test for the time-travel property
 
@@ -117,10 +119,6 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
     We need to specify global constants in such a way that we can test with
     different values (e.g. test with different values of ~k~).
 
-*** Time travel property
-    This will require adaptations in several places, from specs up to actual
-    implementation. I don't know whether it might impact consensus as well.
-
 *** Support invalid signals in trace
     A trace should contain predicate failures. The traces we have at the moment
     should be a specialization of more general traces with failures.
@@ -170,3 +168,6 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
     Moreover, shouldn't we pack them?
 
 *** Audit data structure memory optimizations
+
+*** Remove ProtocolParametersUpdate use just ProtocolParameters
+    To conform to the spec.
