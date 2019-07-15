@@ -123,12 +123,8 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
     A trace should contain predicate failures. The traces we have at the moment
     should be a specialization of more general traces with failures.
 
-*** Conformance tests are taking very long 6~10 minutes!
-    We need to profile them!
 
-*** Sync Byron implementation with formal spec!
-
-*** Fix UTxO part of the executable model and implementation
+*** [#B] Fix UTxO part of the executable model and implementation
     At the moment we're applying the transactions in the reverse order. But it
     all works because we perform:
 
@@ -167,7 +163,11 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
 
     Moreover, shouldn't we pack them?
 
-*** Audit data structure memory optimizations
+*** [#E] Improve the performance of conformance testing
+    Conformance tests are taking very long 6~10 minutes. We need to profile
+    them.
 
-*** Remove ProtocolParametersUpdate use just ProtocolParameters
-    To conform to the spec.
+*** [#E] Add Nothing fields to ProtocolParametersUpdate
+    Currently the protocol parameter updates always contain ~Just~ value. We
+    should sometimes elaborate to ~Nothing~ (for instance, when nothing
+    changes).
