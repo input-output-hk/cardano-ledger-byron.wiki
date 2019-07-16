@@ -43,18 +43,23 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
       - [ ] Delegation
       - [ ] Update
 
-*** [#B] Verify the time-travel property
+*** [#B] Fix UTxO part of the executable model and implementation
+    At the moment we're applying the transactions in the reverse order. But it
+    all works because we perform:
+
+    #+BEGIN_SRC haskell
+    reverse $ abstractBlock ^. Abstract.bBody . Abstract.bUtxo
+    #+END_SRC
+
+    in ~Test.Cardano.Chain.Elaboration.Block~.
+
+*** [#D] Verify the time-travel property
     This will require adaptations in several places, from specs up to actual
     implementation. I don't know whether it might impact consensus as well.
 
 ***** Add (failing) test for the time-travel property
 
 ***** Adapt the spec to satisfy the time-travel property
-*** [#D] Check stylish-haskell and hlint on CI
-    - Check stylish haskell on CI: do not block merging. But provide warnings
-      (for the PR author and reviewers).
-    - Check hlint on CI: also don't block merging.
-
 *** [#D] Remove tuples and lenses
     We should remove the use of:
     - tuples
@@ -70,6 +75,11 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
       - Template haskell breaks search though tags.
     - Tuples cause compilation errors difficult to understand.
     - Tuples are unwieldy.
+
+*** [#E] Check stylish-haskell and hlint on CI
+    - Check stylish haskell on CI: do not block merging. But provide warnings
+      (for the PR author and reviewers).
+    - Check hlint on CI: also don't block merging.
 
 *** [#E] Look for optimization in the Byron rules
     Some examples:
@@ -123,16 +133,6 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
     A trace should contain predicate failures. The traces we have at the moment
     should be a specialization of more general traces with failures.
 
-
-*** [#B] Fix UTxO part of the executable model and implementation
-    At the moment we're applying the transactions in the reverse order. But it
-    all works because we perform:
-
-    #+BEGIN_SRC haskell
-    reverse $ abstractBlock ^. Abstract.bBody . Abstract.bUtxo
-    #+END_SRC
-
-    in ~Test.Cardano.Chain.Elaboration.Block~.
 
 *** Move the protocol version from the abstract block body into the header
     At the moment we have:
