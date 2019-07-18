@@ -20,13 +20,6 @@ The sub-tasks described in the following sections belong to the three main
 tasks described above. These tasks are prioritized every two weeks, and
 included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
 
-*** [#A] Add support for mutating traces
-    For background see [[https://github.com/input-output-hk/cardano-ledger-specs/issues/604][this issue]].
-
-    We need to give this some priority, as there might be some errors in our
-    rules (either in the formal ones or in their implementation), so we want to
-    detect this as soon as possible.
-
 *** [#A] Align formal and executable specifications
 
     At the moment this is a mess, which makes planning hard since every time
