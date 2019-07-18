@@ -20,32 +20,6 @@ The sub-tasks described in the following sections belong to the three main
 tasks described above. These tasks are prioritized every two weeks, and
 included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
 
-*** [#A] Align formal and executable specifications
-
-    At the moment this is a mess, which makes planning hard since every time
-    we're working on an issue we have to fix random stuff in the executable
-    spec.
-
-    Since the formal and executable specifications were developed in parallel, we
-    need to check that the latter conforms to the former. An initial break down of
-    this task can be done per rule type:
-
-    - [ ] Chain rules
-    - [ ] Ledger rules
-      - [ ] UTxO
-      - [ ] Delegation
-      - [ ] Update
-
-*** [#B] Fix UTxO part of the executable model and implementation
-    At the moment we're applying the transactions in the reverse order. But it
-    all works because we perform:
-
-    #+BEGIN_SRC haskell
-    reverse $ abstractBlock ^. Abstract.bBody . Abstract.bUtxo
-    #+END_SRC
-
-    in ~Test.Cardano.Chain.Elaboration.Block~.
-
 *** [#D] Verify the time-travel property
     This will require adaptations in several places, from specs up to actual
     implementation. I don't know whether it might impact consensus as well.
