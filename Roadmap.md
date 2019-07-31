@@ -4,10 +4,9 @@ The tasks detailed in the following sections are broadly prioritized.
 
 - :hammer: [Validate Valid Generated Chains against Full Specification](#validate-valid-generated-chains-against-full-specification)
 - :hammer: [Validate Invalid Generated Chains against Full Specification](#validate-invalid-generated-chains-against-full-specification)
-- :hammer: [Multiple Validation Modes](#multiple-validation-modes)
-- :hammer: [Improve the Byron Executable Specifications](#improve-the-byron-executable-specifications)
+- :heavy_check_mark: [Multiple Validation Modes](#multiple-validation-modes)
 - :hammer: [Formulate and Implement Properties for our Operational Rules](#formulate-and-implement-properties-for-our-operational-rules)
-- :construction: [Performance Optimisation](#performance-optimisation)
+- :heavy_check_mark: [Performance Optimisation](#performance-optimisation)
 
 ## Validate Valid Generated Chains against Full Specification
 
