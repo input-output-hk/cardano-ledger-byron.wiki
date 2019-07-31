@@ -38,11 +38,11 @@ symbols have the following meaning:
 - :heavy_check_mark:: done
 
 
-|            | Generators         | Elaborators        | Tests              | Audit          |
-|------------|--------------------|--------------------|--------------------|----------------|
-| Delegation | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :construction: |
-| Update     | :heavy_check_mark: | :heavy_check_mark: | :construction:     | :construction: |
-| UTxO       | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :construction: |
+|            | Generators         | Elaborators        | Tests              | Audit    |
+|------------|--------------------|--------------------|--------------------|----------|
+| Delegation | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :hammer: |
+| Update     | :heavy_check_mark: | :heavy_check_mark: | :hammer:           | :hammer: |
+| UTxO       | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :hammer: |
 
 
 ## Validate Invalid Generated Chains against Full Specification
