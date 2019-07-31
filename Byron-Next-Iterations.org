@@ -2,10 +2,10 @@
 #+STARTUP: hidestars
 #+STARTUP: odd
 
-* Incomplete Tasks
+* Potential next tasks
 
-This page contains list of tasks that should be carried out to deliver the
-Byron ledger to mainnet. There are three main tasks that need to be completed:
+This page contains list of sub-tasks related to the main tasks that need to be
+carried out to deliver the Byron ledger to mainnet:
 
 1. Conformance tests of valid chains: every valid chain generated according to
    the rules defined in the [[https://hydra.iohk.io/job/Cardano/cardano-ledger-specs/byronChainSpec/latest/download-by-type/doc-pdf/blockchain-spec][formal specification]] should be valid according to
@@ -138,3 +138,20 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
     Currently the protocol parameter updates always contain ~Just~ value. We
     should sometimes elaborate to ~Nothing~ (for instance, when nothing
     changes).
+
+*** Give more information about validation errors
+    For instance, at the moment we see messages like the following:
+
+    #+BEGIN_SRC haskell
+    ChainValidationUpdateError (Registration (InvalidSoftwareVersion ;bw:0))
+    #+END_SRC
+
+    But we don't give any additional information.
+
+    We might want to add a `orThrowErrorWithReasons` (or something like that)
+    combinator that throws an error given a list of reasons, or just change the
+    predicates to from ~Bool~ to ~m~, where ~Monad Error m~.
+
+*** Expose all Trace symbols
+    Why? Because then we can copy and paste `hedgehog` counterexamples. Put the
+    symbols that shouldn't be used in an `Internal` module.
