@@ -41,8 +41,8 @@ symbols have the following meaning:
 |            | Generators         | Elaborators        | Tests              | Audit          |
 |------------|--------------------|--------------------|--------------------|----------------|
 | Delegation | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :construction: |
-| Update     | :hammer:           | :construction:     | :construction:     | :construction: |
-| UTxO       | :hammer:           | :heavy_check_mark: | :hammer:           | :construction: |
+| Update     | :heavy_check_mark: | :heavy_check_mark: | :construction:     | :construction: |
+| UTxO       | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :construction: |
 
 
 ## Validate Invalid Generated Chains against Full Specification
@@ -76,7 +76,7 @@ properties.
   - [every valid protocol update allows to produce new blocks](https://github.com/input-output-hk/cardano-ledger-specs/issues/287)
 - UTxO
   - [utxo and transaction outputs must be disjoint](https://github.com/input-output-hk/cardano-ledger-specs/issues/284)
-  - [no double spending and utxo is inputs minus outputs](https://github.com/input-output-hk/cardano-ledger-specs/issues/263)
+  - [~no double spending and utxo is inputs minus outputs~](https://github.com/input-output-hk/cardano-ledger-specs/issues/263)
 
 ## Performance Optimisation
 
