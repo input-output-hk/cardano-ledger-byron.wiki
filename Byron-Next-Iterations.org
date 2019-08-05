@@ -20,6 +20,15 @@ The sub-tasks described in the following sections belong to the three main
 tasks described above. These tasks are prioritized every two weeks, and
 included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
 
+*** [#A] ProtVer should be a product of Word64
+    Instead of naturals. Otherwise we need to handle potential overflows when
+    elaborating.
+
+    Moreover, shouldn't we pack them?
+
+*** [#A] Expose all Trace symbols
+    Why? Because then we can copy and paste `hedgehog` counterexamples. Put the
+    symbols that shouldn't be used in an `Internal` module.
 *** [#D] Verify the time-travel property
     This will require adaptations in several places, from specs up to actual
     implementation. I don't know whether it might impact consensus as well.
@@ -124,12 +133,6 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
 
     This should be in the block body.
 
-*** ProtVer should be a product of Word64
-    Instead of naturals. Otherwise we need to handle potential overflows when
-    elaborating.
-
-    Moreover, shouldn't we pack them?
-
 *** [#E] Improve the performance of conformance testing
     Conformance tests are taking very long 6~10 minutes. We need to profile
     them.
@@ -151,7 +154,3 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
     We might want to add a `orThrowErrorWithReasons` (or something like that)
     combinator that throws an error given a list of reasons, or just change the
     predicates to from ~Bool~ to ~m~, where ~Monad Error m~.
-
-*** Expose all Trace symbols
-    Why? Because then we can copy and paste `hedgehog` counterexamples. Put the
-    symbols that shouldn't be used in an `Internal` module.

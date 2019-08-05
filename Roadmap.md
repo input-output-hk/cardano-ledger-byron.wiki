@@ -40,7 +40,7 @@ symbols have the following meaning:
 |            | Generators         | Elaborators        | Tests              | Audit    |
 |------------|--------------------|--------------------|--------------------|----------|
 | Delegation | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :hammer: |
-| Update     | :heavy_check_mark: | :heavy_check_mark: | :hammer:           | :hammer: |
+| Update     | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :hammer: |
 | UTxO       | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :hammer: |
 
 
