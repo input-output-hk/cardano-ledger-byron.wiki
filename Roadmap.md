@@ -50,12 +50,12 @@ This task extends our conformance tests to cover the case of invalid chains.
 Here we want to check that the executable specification and concrete
 implementation agree on when the validation should fail.
 
-|               | Manual Invalid Generators | Goblins Generators | Manual Generators Tests | Goblins Tests  |
-|---------------|---------------------------|--------------------|-------------------------|----------------|
-| Delegation    | :heavy_check_mark:        | :heavy_check_mark: | :heavy_check_mark:      | :construction: |
-| Update        | :heavy_check_mark:        | :heavy_check_mark: | :hammer:                | :construction: |
-| UTxO          | :question:                | :heavy_check_mark: | :construction:          | :construction: |
-| Block headers | :construction:            | :question:         | :construction           | :construction: |
+|               | Manual invalid generators | Goblins generators | Tests with manual generators | Tests with Goblins |
+|---------------|---------------------------|--------------------|------------------------------|--------------------|
+| Delegation    | :heavy_check_mark:        | :heavy_check_mark: | :heavy_check_mark:           | :construction:     |
+| Update        | :heavy_check_mark:        | :heavy_check_mark: | :hammer:                     | :construction:     |
+| UTxO          | :question:                | :heavy_check_mark: | :construction:               | :construction:     |
+| Block headers | :construction:            | :question:         | :construction                | :construction:     |
 
 ## Multiple Validation Modes
 _Related to [input-output-hk/ouroboros-network#440](https://github.com/input-output-hk/ouroboros-network/issues/440)_
