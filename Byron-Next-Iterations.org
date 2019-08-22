@@ -29,6 +29,23 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
 *** [#A] Expose all Trace symbols
     Why? Because then we can copy and paste `hedgehog` counterexamples. Put the
     symbols that shouldn't be used in an `Internal` module.
+*** [#C] Allow an additional state in the trace generator
+
+    In the UTXOW trace generator we need a set of addresses to generate:
+
+    - an initial UTxO
+    - transactions
+
+    At the moment this set of addresses is hardcoded. However it'd be sensible
+    to allow the ~initEnvGen~ and ~sigGen~ to take an additional state that
+    allows to pass information that is related to the trace generation
+    algorithm but unrelated to the STS (such as the set of addresses above).
+
+*** [#C] Investigate how to specify global constants in the STS formalism
+
+    We need to specify global constants in such a way that we can test with
+    different values (e.g. test with different values of ~k~).
+
 *** [#D] Verify the time-travel property
     This will require adaptations in several places, from specs up to actual
     implementation. I don't know whether it might impact consensus as well.
@@ -57,12 +74,6 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
       (for the PR author and reviewers).
     - Check hlint on CI: also don't block merging.
 
-*** [#E] Look for optimization in the Byron rules
-    Some examples:
-    - Can't ~bvs~ be a map from genesis keys to block versions? In that way
-      we make sure we don't have a key endorsing multiple versions of a
-      protocol.
-
 *** [#E] Reorganize the Byron ledger rules
 
     Each of the chain ledger rules are separated in modules, this allow us to
@@ -79,18 +90,6 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
     This task involves reorganizing the ledger rules so that each rule is in
     its own module, like they are in the chain executable spec.
 
-*** [#E] Allow an additional state in the trace generator
-
-    In the UTXOW trace generator we need a set of addresses to generate:
-
-    - an initial UTxO
-    - transactions
-
-    At the moment this set of addresses is hardcoded. However it'd be sensible
-    to allow the ~initEnvGen~ and ~sigGen~ to take an additional state that
-    allows to pass information that is related to the trace generation
-    algorithm but unrelated to the STS (such as the set of addresses above).
-
 *** [#E] Investigate how we can specify initial states outside our operational rules
 
     This requires:
@@ -100,57 +99,7 @@ included in milestones. Priorities range from ~A~ (higher) to ~E~ (lowest).
 
     For background see [[https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558346452097200][this thread]] and [[https://input-output-rnd.slack.com/archives/CCRB7BU8Y/p1558431425131800][this thread]].
 
-*** [#E] Investigate how to specify global constants in the STS formalism
-
-    We need to specify global constants in such a way that we can test with
-    different values (e.g. test with different values of ~k~).
-
-*** Support invalid signals in trace
-    A trace should contain predicate failures. The traces we have at the moment
-    should be a specialization of more general traces with failures.
-
-
-*** Move the protocol version from the abstract block body into the header
-    At the moment we have:
-
-    #+BEGIN_SRC haskell
-
-      data BlockBody
-        = BlockBody
-        { _bDCerts     :: [DCert]
-        -- ^ Delegation certificates
-        , _bUtxo       :: [TxWits]
-        -- ^ UTxO payload
-        , _bUpdProp    :: Maybe UProp
-        -- ^ Update proposal payload
-        , _bUpdVotes   :: [Vote]
-        -- ^ Update votes payload
-        , _bProtVer    :: ProtVer
-        -- ^ Protocol version
-        } deriving (Generic, Show)
-
-    #+END_SRC
-
-    This should be in the block body.
-
-*** [#E] Improve the performance of conformance testing
-    Conformance tests are taking very long 6~10 minutes. We need to profile
-    them.
-
 *** [#E] Add Nothing fields to ProtocolParametersUpdate
     Currently the protocol parameter updates always contain ~Just~ value. We
     should sometimes elaborate to ~Nothing~ (for instance, when nothing
     changes).
-
-*** Give more information about validation errors
-    For instance, at the moment we see messages like the following:
-
-    #+BEGIN_SRC haskell
-    ChainValidationUpdateError (Registration (InvalidSoftwareVersion ;bw:0))
-    #+END_SRC
-
-    But we don't give any additional information.
-
-    We might want to add a `orThrowErrorWithReasons` (or something like that)
-    combinator that throws an error given a list of reasons, or just change the
-    predicates to from ~Bool~ to ~m~, where ~Monad Error m~.
