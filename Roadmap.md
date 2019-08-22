@@ -55,7 +55,7 @@ implementation agree on when the validation should fail.
 | Delegation    | :heavy_check_mark:        | :heavy_check_mark: | :heavy_check_mark:           | :construction:     |
 | Update        | :heavy_check_mark:        | :heavy_check_mark: | :hammer:                     | :construction:     |
 | UTxO          | :question:                | :heavy_check_mark: | :construction:               | :construction:     |
-| Block headers | :construction:            | :question:         | :construction                | :construction:     |
+| Block headers | :construction:            | :question:         | :construction:               | :construction:     |
 
 ## Multiple Validation Modes
 _Related to [input-output-hk/ouroboros-network#440](https://github.com/input-output-hk/ouroboros-network/issues/440)_
