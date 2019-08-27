@@ -24,7 +24,7 @@ The tasks detailed in the following sections are broadly prioritized.
 
 Expose the ledger rules to the consensus layer, so that they can be used there.
 
-### Mem-pool integration
+- [] Mem-pool integration
 
 ## Add serialization support
 
@@ -43,13 +43,16 @@ to prevent the (valid) generators from hiding errors in the specification. For
 instance, if we generate increasing slots, we have a property that checks this,
 but the STS checks for `<=`, when the generator will be hiding this error away.
 
+- [] Valid signal generators
+- [] Invalid signal generators
+
 ## Draft up properties
 
 Draft up (pen and paper) properties of the Shelley spec. TODO: identify here
 the aspects of the system for which properties can be written in parallel, by
 different people.
 
-## Goblins - unhappy path testing
+## Code up property tests
 
 ## Use right crypto
 
