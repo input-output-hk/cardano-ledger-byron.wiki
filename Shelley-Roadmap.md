@@ -9,6 +9,7 @@ symbols have the following meaning:
 
 The tasks detailed in the following sections are broadly prioritized.
 
+- :hammer [Sync formal and executable specs](#Sync-formal-and-executable-specs)
 - :hammer: [Integrate with consensus](#Integrate-with-consensus)
 - :construction: [Add serialization support](#Add-serialization-support)
 - :construction: [Write generators](#Write-generators)
@@ -16,6 +17,8 @@ The tasks detailed in the following sections are broadly prioritized.
 - :construction: [Code up property tests](#Code-up-property-tests)
 - :construction: [Use right crypto](#Use-right-crypto)
 - :construction: [Finish the Shelley spec](#Finish-the-Shelley-spec)
+
+## Sync formal and executable specs
 
 ## Integrate with consensus
 
@@ -32,6 +35,11 @@ get a serialized version of a part of a data structure.
 We need to write generators for the different signals used in Shelley. TODO:
 identify here the __minimal__ set of STS that'd be required for testing the
 desired properties.
+
+We need to code valid generators, and also failure profiles, which are crucial
+to prevent the (valid) generators from hiding errors in the specification. For
+instance, if we generate increasing slots, we have a property that checks this,
+but the STS checks for `<=`, when the generator will be hiding this error away.
 
 ## Draft up properties
 
