@@ -59,7 +59,7 @@ Blockchain layer:
 
 Expose the ledger rules to the consensus layer, so that they can be used there.
 
-- [] Mem-pool integration
+- [ ] Mempool integration
 
 ## Add serialization support
 
