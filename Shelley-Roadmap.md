@@ -24,6 +24,8 @@ The tasks detailed in the following sections are broadly prioritized.
 
 Expose the ledger rules to the consensus layer, so that they can be used there.
 
+### Mem-pool integration
+
 ## Add serialization support
 
 Work on a design for serialization, where we can have support for annotated
@@ -46,6 +48,8 @@ but the STS checks for `<=`, when the generator will be hiding this error away.
 Draft up (pen and paper) properties of the Shelley spec. TODO: identify here
 the aspects of the system for which properties can be written in parallel, by
 different people.
+
+## Goblins - unhappy path testing
 
 ## Use right crypto
 
