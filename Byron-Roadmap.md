@@ -54,8 +54,17 @@ implementation agree on when the validation should fail.
 |---------------|---------------------------|--------------------|------------------------------|--------------------|
 | Delegation    | :heavy_check_mark:        | :heavy_check_mark: | :heavy_check_mark:           | :construction:     |
 | Update        | :heavy_check_mark:        | :heavy_check_mark: | :hammer:                     | :construction:     |
-| UTxO          | :question:                | :heavy_check_mark: | :construction:               | :construction:     |
-| Block headers | :construction:            | :question:         | :construction:               | :construction:     |
+| UTxO          | :question:                | :heavy_check_mark: | :question:                   | :construction:     |
+| Block headers | :construction:            | :question:         | :construction:               | :question:         |
+
+The reason why some generators and tests are marked with a :question: symbol is
+that we for these there exists alternative tests. For instance, if we have
+goblins generators for UTxO, then we could skip manually written generators.
+Having both generators (manual and goblins) is a nice to have, but by no means
+required for completing this task. By only having one kind of generators we
+might be exploring less test cases, but it is difficult to know whether this is
+the case and what is the portion of the state space we're failing to explore.
+
 
 ## Multiple Validation Modes
 _Related to [input-output-hk/ouroboros-network#440](https://github.com/input-output-hk/ouroboros-network/issues/440)_
