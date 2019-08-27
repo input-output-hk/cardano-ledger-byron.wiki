@@ -34,26 +34,26 @@ UTxO:
 Delegation:
 
  - [x] DELEG https://github.com/input-output-hk/cardano-ledger-specs/issues/733
- - [] POOL https://github.com/input-output-hk/cardano-ledger-specs/issues/734
+ - [ ] POOL https://github.com/input-output-hk/cardano-ledger-specs/issues/734
  - [x] DELEGS https://github.com/input-output-hk/cardano-ledger-specs/issues/735
 
 Rewards/epoch boundary: 
 
- - [] SNAP https://github.com/input-output-hk/cardano-ledger-specs/issues/737
- - [] NEWPP https://github.com/input-output-hk/cardano-ledger-specs/issues/738
+ - [ ] SNAP https://github.com/input-output-hk/cardano-ledger-specs/issues/737
+ - [ ] NEWPP https://github.com/input-output-hk/cardano-ledger-specs/issues/738
  - [x] EPOCH https://github.com/input-output-hk/cardano-ledger-specs/issues/739
 
 Blockchain layer:
 
- - [] UPDN https://github.com/input-output-hk/cardano-ledger-specs/issues/740
- - [] NEWEPOCH https://github.com/input-output-hk/cardano-ledger-specs/issues/741
+ - [ ] UPDN https://github.com/input-output-hk/cardano-ledger-specs/issues/740
+ - [ ] NEWEPOCH https://github.com/input-output-hk/cardano-ledger-specs/issues/741
  - [x] RUPD https://github.com/input-output-hk/cardano-ledger-specs/issues/742
- - [] BHEAD https://github.com/input-output-hk/cardano-ledger-specs/issues/743
- - [] OCERT https://github.com/input-output-hk/cardano-ledger-specs/issues/744
- - [] OVERLAY https://github.com/input-output-hk/cardano-ledger-specs/issues/745
- - [] PRTCL https://github.com/input-output-hk/cardano-ledger-specs/issues/746
- - [] BBODY https://github.com/input-output-hk/cardano-ledger-specs/issues/747
- - [] CHAIN https://github.com/input-output-hk/cardano-ledger-specs/issues/748
+ - [ ] BHEAD https://github.com/input-output-hk/cardano-ledger-specs/issues/743
+ - [ ] OCERT https://github.com/input-output-hk/cardano-ledger-specs/issues/744
+ - [ ] OVERLAY https://github.com/input-output-hk/cardano-ledger-specs/issues/745
+ - [ ] PRTCL https://github.com/input-output-hk/cardano-ledger-specs/issues/746
+ - [ ] BBODY https://github.com/input-output-hk/cardano-ledger-specs/issues/747
+ - [ ] CHAIN https://github.com/input-output-hk/cardano-ledger-specs/issues/748
 
 ## Integrate with consensus
 
