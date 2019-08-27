@@ -78,8 +78,8 @@ to prevent the (valid) generators from hiding errors in the specification. For
 instance, if we generate increasing slots, we have a property that checks this,
 but the STS checks for `<=`, when the generator will be hiding this error away.
 
-- [] Valid signal generators
-- [] Invalid signal generators
+- [ ] Valid signal generators
+- [ ] Invalid signal generators
 
 ## Draft up properties
 
