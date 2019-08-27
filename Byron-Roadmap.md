@@ -2,10 +2,10 @@
 
 The tasks detailed in the following sections are broadly prioritized.
 
-- :hammer: [Validate Valid Generated Chains against Full Specification](#validate-valid-generated-chains-against-full-specification)
+- :heavy_check_mark: [Validate Valid Generated Chains against Full Specification](#validate-valid-generated-chains-against-full-specification)
 - :hammer: [Validate Invalid Generated Chains against Full Specification](#validate-invalid-generated-chains-against-full-specification)
 - :heavy_check_mark: [Multiple Validation Modes](#multiple-validation-modes)
-- :hammer: [Formulate and Implement Properties for our Operational Rules](#formulate-and-implement-properties-for-our-operational-rules)
+- :heavy_check_mark: [Formulate and Implement Properties for our Operational Rules](#formulate-and-implement-properties-for-our-operational-rules)
 - :heavy_check_mark: [Performance Optimisation](#performance-optimisation)
 
 ## Validate Valid Generated Chains against Full Specification
@@ -37,11 +37,11 @@ symbols have the following meaning:
 - :heavy_check_mark:: done
 
 
-|            | Generators         | Elaborators        | Tests              | Audit    |
-|------------|--------------------|--------------------|--------------------|----------|
-| Delegation | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :hammer: |
-| Update     | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :hammer: |
-| UTxO       | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :hammer: |
+|            | Generators         | Elaborators        | Tests              |
+|------------|--------------------|--------------------|--------------------|
+| Delegation | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Update     | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| UTxO       | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
 
 ## Validate Invalid Generated Chains against Full Specification
@@ -67,13 +67,14 @@ _Related to [input-output-hk/ouroboros-network#440](https://github.com/input-out
 ## Formulate and Implement Properties for our Operational Rules
 
 To make sure our rules are sound we should test them against some desirable
-properties.
+properties. Depending on the time left these are some properties we want to
+check:
 
 - Delegation:
   - [~delegation certificates cannot be replayed~](https://github.com/input-output-hk/cardano-ledger-specs/issues/511)
   - genesis keys can delegate at most once per-epoch
 - Update
-  - [every valid protocol update allows to produce new blocks](https://github.com/input-output-hk/cardano-ledger-specs/issues/287)
+  - [~every valid protocol update allows to produce new blocks~](https://github.com/input-output-hk/cardano-ledger-specs/issues/287)
 - UTxO
   - [utxo and transaction outputs must be disjoint](https://github.com/input-output-hk/cardano-ledger-specs/issues/284)
   - [~no double spending and utxo is inputs minus outputs~](https://github.com/input-output-hk/cardano-ledger-specs/issues/263)
