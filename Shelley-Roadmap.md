@@ -9,7 +9,7 @@ symbols have the following meaning:
 
 The tasks detailed in the following sections are broadly prioritized.
 
-- :hammer [Sync formal and executable specs](#Sync-formal-and-executable-specs)
+- :hammer: [Sync formal and executable specs](#Sync-formal-and-executable-specs)
 - :hammer: [Integrate with consensus](#Integrate-with-consensus)
 - :construction: [Add serialization support](#Add-serialization-support)
 - :construction: [Write generators](#Write-generators)
