@@ -54,7 +54,7 @@ implementation agree on when the validation should fail.
 |---------------|---------------------------|--------------------|------------------------------|--------------------|
 | Delegation    | :heavy_check_mark:        | :heavy_check_mark: | :heavy_check_mark:           | :question:         |
 | Update        | :heavy_check_mark:        | :heavy_check_mark: | :heavy_check_mark:           | :question:         |
-| UTxO          | :question:                | :heavy_check_mark: | :question:                   | :question:         |
+| UTxO          | :question:                | :heavy_check_mark: | :question:                   | :hammer:           |
 | Block headers | :hammer:                  | :question:         | :hammer:                     | :question:         |
 
 The reason why some generators and tests are marked with a :question: symbol is
