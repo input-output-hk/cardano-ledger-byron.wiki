@@ -11,6 +11,7 @@ The tasks detailed in the following sections are broadly prioritized.
 
 - :hammer: [Sync formal and executable specs](#Sync-formal-and-executable-specs)
 - :hammer: [Integrate with consensus](#Integrate-with-consensus)
+- :hammer: [Rewards transfer](#Rewards-transfer)
 - :construction: [Add serialization support](#Add-serialization-support)
 - :construction: [Write generators](#Write-generators)
 - :construction: [Draft up properties](#Draft-up-properties)
@@ -22,7 +23,7 @@ The tasks detailed in the following sections are broadly prioritized.
 
 Issues related to synchronising Executable spec with the formal spec:
 
-Updates: 
+Updates:
 
  - [x] PPUP https://github.com/input-output-hk/cardano-ledger-specs/issues/729
  - [x] AVUP https://github.com/input-output-hk/cardano-ledger-specs/issues/730
@@ -37,7 +38,7 @@ Delegation:
  - [ ] POOL https://github.com/input-output-hk/cardano-ledger-specs/issues/734
  - [x] DELEGS https://github.com/input-output-hk/cardano-ledger-specs/issues/735
 
-Rewards/epoch boundary: 
+Rewards/epoch boundary:
 
  - [ ] SNAP https://github.com/input-output-hk/cardano-ledger-specs/issues/737
  - [ ] NEWPP https://github.com/input-output-hk/cardano-ledger-specs/issues/738
@@ -60,6 +61,11 @@ Blockchain layer:
 Expose the ledger rules to the consensus layer, so that they can be used there.
 
 - [ ] Mempool integration
+
+## Rewards transfer
+
+Design and implement a mechanism for transferring rewards from _rustnet_ to
+mainnet. And also probably from AVVM to mainnet.
 
 ## Add serialization support
 
