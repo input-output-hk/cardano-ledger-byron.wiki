@@ -52,10 +52,10 @@ implementation agree on when the validation should fail.
 
 |               | Manual invalid generators | Goblins generators | Tests with manual generators | Tests with Goblins |
 |---------------|---------------------------|--------------------|------------------------------|--------------------|
-| Delegation    | :heavy_check_mark:        | :heavy_check_mark: | :heavy_check_mark:           | :construction:     |
-| Update        | :heavy_check_mark:        | :heavy_check_mark: | :hammer:                     | :construction:     |
-| UTxO          | :question:                | :heavy_check_mark: | :question:                   | :construction:     |
-| Block headers | :construction:            | :question:         | :construction:               | :question:         |
+| Delegation    | :heavy_check_mark:        | :heavy_check_mark: | :heavy_check_mark:           | :question:         |
+| Update        | :heavy_check_mark:        | :heavy_check_mark: | :heavy_check_mark:           | :question:         |
+| UTxO          | :question:                | :heavy_check_mark: | :question:                   | :question:         |
+| Block headers | :hammer:                  | :question:         | :hammer:                     | :question:         |
 
 The reason why some generators and tests are marked with a :question: symbol is
 that we for these there exists alternative tests. For instance, if we have
